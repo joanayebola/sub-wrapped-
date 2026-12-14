@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { inlineLogo } from "@/lib/cards/logo";
 import { discoverPublication } from "@/lib/services/discover";
 import { jsonError, rateLimit, readJson, sameOrigin } from "@/lib/security/request";
 import { DiscoveryError } from "@/lib/substack/types";
@@ -19,7 +20,8 @@ export async function POST(req: Request) {
   try {
     const publication = await discoverPublication(body.url);
     await track({ name: "discovery_succeeded", sessionId: body.sessionId ?? null, props: { host: publication.hostname } });
-    return Response.json({ publication });
+    const logoSrc = await inlineLogo(publication.logoUrl);
+    return Response.json({ publication: { ...publication, logoSrc } });
   } catch (err) {
     if (err instanceof DiscoveryError) {
       await track({ name: "discovery_failed", sessionId: body.sessionId ?? null, props: { code: err.code } });

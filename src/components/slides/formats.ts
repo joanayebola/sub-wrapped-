@@ -22,9 +22,9 @@ export interface SlideFonts {
 
 export const SATORI_FONTS: SlideFonts = { display: "Display", text: "Text", serif: "Serif" };
 export const BROWSER_FONTS: SlideFonts = {
-  display: "var(--font-display), 'Arial Black', sans-serif",
-  text: "var(--font-text), 'Helvetica Neue', Arial, sans-serif",
-  serif: "var(--font-serif), Georgia, serif",
+  display: "var(--font-display)",
+  text: "var(--font-sans)",
+  serif: "var(--font-serif)",
 };
 
 /**

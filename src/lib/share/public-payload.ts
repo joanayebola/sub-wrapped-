@@ -42,9 +42,10 @@ export function buildPublicPayload(report: FullReport, selectedIds: string[], in
   };
 }
 
-function periodLabelOf(report: FullReport): string {
+export function periodLabelOf(report: Pick<FullReport, "slides" | "periodId">): string {
   const intro = report.slides.find((s) => s.kind === "intro");
-  return intro && intro.kind === "intro" ? intro.data.periodLabel : report.periodId;
+  if (intro && intro.kind === "intro") return intro.data.soFar ? `${intro.data.periodLabel} so far` : intro.data.periodLabel;
+  return report.periodId;
 }
 
 export function newShareSlug(publicationName: string, periodId: string): string {

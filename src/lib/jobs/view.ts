@@ -3,6 +3,9 @@ import { parsePeriodId, periodFetchFloor } from "@/lib/config/period";
 
 export interface JobView {
   id: string;
+  publicationId: string;
+  periodId: string;
+  timezone: string;
   status: JobRow["status"];
   stage: JobRow["stage"];
   pagesFetched: number;
@@ -27,6 +30,9 @@ export function publicJobView(job: JobRow, now = new Date()): JobView {
   else if (job.oldestSeenAt) coverage = Math.max(0, Math.min(1, (top - Date.parse(job.oldestSeenAt)) / Math.max(1, top - floor)));
   return {
     id: job.id,
+    publicationId: job.publicationId,
+    periodId: job.periodId,
+    timezone: job.timezone,
     status: job.status,
     stage: job.stage,
     pagesFetched: job.pagesFetched,

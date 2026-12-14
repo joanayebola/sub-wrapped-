@@ -149,7 +149,7 @@ export function classifyArchetype(metrics: MetricMap, opts: { elapsedWeeks: numb
     candidates.push({
       id: "dispatcher",
       name: "The Dispatcher",
-      line: "Short, sharp and to the point. You wrote it, hit send, and moved on.",
+      line: "You wrote it, hit send, and moved on to the next one.",
       because,
       metricIds: ["posts.total", "words.median"],
       score: 0.1,

@@ -360,7 +360,8 @@ function RhythmSlide({ ctx, slide }: { ctx: Ctx; slide: SlideOf<"rhythm"> }) {
   const width = ctx.w - ctx.pad * 2;
   const max = Math.max(1, ...d.weekdays);
   const colW = width / 7;
-  const chartH = ctx.visualH - 70;
+  // Leaves room for the weekday labels, the "each dot" note and the footnote.
+  const chartH = ctx.visualH - 130;
   const r = Math.min(colW * 0.32, 26);
   const perDot = Math.max(1, Math.ceil(max / Math.max(1, Math.floor((chartH - 8) / (r * 2.3)))));
   return (

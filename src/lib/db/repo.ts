@@ -744,4 +744,7 @@ export async function purgeExpired(sql: Sql = db()) {
   await sql`update publications set archive_synced_at = null, archive_synced_floor = null, archive_reached_start = false
     where archive_synced_at < now() - interval '30 days'`;
   await sql`delete from product_events where created_at < now() - interval '400 days'`;
+  // Reports (with their imports and share links, by cascade) expire after 180 days.
+  await sql`delete from wrapped_reports where created_at < now() - interval '180 days'`;
+  await sql`delete from generation_jobs where status not in ('queued', 'running') and created_at < now() - interval '30 days'`;
 }
