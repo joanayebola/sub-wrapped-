@@ -36,6 +36,42 @@ export interface BuiltReport {
   postsInPeriod: number;
 }
 
+export interface RebuildContext {
+  period: ReportingPeriod;
+  timeZone: string;
+  periodComplete: boolean;
+  dataThroughDay: number;
+  elapsedDays: number;
+  publication: ReportInput["publication"];
+}
+
+/** Metrics that came from private imports; dropped before re-adding fresh ones. */
+export function publicOnly(metrics: MetricMap): MetricMap {
+  return Object.fromEntries(Object.entries(metrics).filter(([, m]) => m.provenance.source !== "subscriber_import"));
+}
+
+/**
+ * Regenerates insights, archetype and slides from stored public metrics plus
+ * optional private analytics. Used when a writer adds or removes an import;
+ * no archive refetch is needed.
+ */
+export function rebuildFromMetrics(publicMetrics: MetricMap, subscribers: SubscriberAggregates | null, ctx: RebuildContext) {
+  const metrics: MetricMap = { ...publicOnly(publicMetrics), ...(subscribers ? computePrivateMetrics(subscribers, ctx.period) : {}) };
+  const insights = generateInsights(metrics, ctx.period, { periodComplete: ctx.periodComplete, timeZone: ctx.timeZone });
+  const archetype = classifyArchetype(metrics, { elapsedWeeks: ctx.elapsedDays / 7 });
+  const slides = buildSlides({
+    metrics,
+    insights,
+    archetype,
+    period: ctx.period,
+    periodComplete: ctx.periodComplete,
+    dataThroughDay: ctx.dataThroughDay,
+    publication: ctx.publication,
+    timeZone: ctx.timeZone,
+  });
+  return { metrics, insights, archetype, slides };
+}
+
 export function buildReport(input: ReportInput): BuiltReport {
   const base = computeMetrics({
     posts: input.posts,
@@ -46,19 +82,14 @@ export function buildReport(input: ReportInput): BuiltReport {
     archiveComplete: input.archiveComplete,
     skippedItems: input.skippedItems,
   });
-  const metrics: MetricMap = { ...base.metrics, ...(input.subscribers ? computePrivateMetrics(input.subscribers, input.period) : {}) };
-  const insights = generateInsights(metrics, input.period, { periodComplete: base.periodComplete, timeZone: input.timeZone });
   const progress = periodProgress(input.period, input.now, input.timeZone);
-  const archetype = classifyArchetype(metrics, { elapsedWeeks: progress.elapsedDays / 7 });
-  const slides = buildSlides({
-    metrics,
-    insights,
-    archetype,
+  const { metrics, insights, archetype, slides } = rebuildFromMetrics(base.metrics, input.subscribers ?? null, {
     period: input.period,
+    timeZone: input.timeZone,
     periodComplete: base.periodComplete,
     dataThroughDay: base.dataThroughDay,
+    elapsedDays: progress.elapsedDays,
     publication: input.publication,
-    timeZone: input.timeZone,
   });
   const postsInPeriod = base.contentPosts.length;
   return {

@@ -203,8 +203,12 @@ export function buildSlides(input: StoryInput): SlideSpec[] {
     add(
       slide("rhythm", {
         headline: weekday.tied ? "You kept your own schedule." : `${weekday.label} was your day.`,
-        stat: weekStreak >= 3 ? { value: formatInt(weekStreak), label: "weeks in a row" } : null,
-        support: `${weekday.tied ? "No single day won out." : `${formatPct(weekday.share)} of your posts went out on a ${weekday.label}.`} ${streakText}`,
+        stat: weekday.tied
+          ? weekStreak >= 3
+            ? { value: formatInt(weekStreak), label: "weeks in a row" }
+            : null
+          : { value: formatPct(weekday.share), label: `of your posts went out on a ${weekday.label}` },
+        support: weekday.tied ? `No single day won out. ${streakText}` : streakText,
         footnote: "Days and weeks in your timezone. Weeks run Monday to Sunday.",
         metricIds: ["posts.top_weekday", "posts.by_weekday", "streak.weeks", "streak.days"],
         alt: `${weekday.label} was your most common publishing day. ${streakText}`,
