@@ -31,7 +31,7 @@ async function newJob(ownerKey = "a".repeat(64), timezone = "Europe/London") {
 async function runToEnd(jobId: string, adapter: FixtureAdapter, maxTicks = 20) {
   let last;
   for (let i = 0; i < maxTicks; i++) {
-    last = await advanceJob(jobId, { adapter, sql, now, maxPagesPerTick: 1 });
+    last = await advanceJob(jobId, { adapter, sql, now, maxPagesPerTick: 1, retryHoldSeconds: 0, pageDelayMs: 0 });
     if (last.outcome === "finished") return last;
   }
   return last!;
@@ -106,6 +106,19 @@ describe("generation jobs", () => {
     expect(adapter.calls).toBe(4);
     const errors = await sql`select count(*)::int as n from data_source_records where job_id = ${job.id} and status = 'error'`;
     expect(errors[0].n).toBe(1);
+  });
+
+  it("backs off after a transient failure instead of retrying at once", async () => {
+    const { job } = await newJob();
+    const adapter = new FixtureAdapter({ failOn: (call) => (call === 1 ? new ArchiveError("busy", true, "http_429") : null) });
+    const first = await advanceJob(job.id, { adapter, sql, now });
+    expect(first.job?.lastErrorCode).toBe("archive_retry");
+    expect(first.job?.leaseOwner).toBeNull();
+    // Held: nobody can claim it during the backoff window.
+    expect((await advanceJob(job.id, { adapter, sql, now })).outcome).toBe("busy");
+    expect(adapter.calls).toBe(1);
+    const [rec] = await sql`select error_code from data_source_records where job_id = ${job.id}`;
+    expect(rec.error_code).toBe("http_429");
   });
 
   it("marks the report partial, never complete, when later pages keep failing", async () => {

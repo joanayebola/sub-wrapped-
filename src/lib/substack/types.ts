@@ -93,6 +93,8 @@ export class ArchiveError extends Error {
   constructor(
     message: string,
     public readonly transient: boolean,
+    /** Short machine-readable cause, recorded with the fetch (never shown to users). */
+    public readonly reason: string = transient ? "transient" : "permanent",
   ) {
     super(message);
     this.name = "ArchiveError";

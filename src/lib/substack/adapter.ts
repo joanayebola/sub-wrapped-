@@ -1,4 +1,4 @@
-import { SafeFetchError, safeFetch, withRetry } from "@/lib/security/safe-fetch";
+import { parseRetryAfter, SafeFetchError, safeFetch, withRetry } from "@/lib/security/safe-fetch";
 import type { UrlTarget } from "@/lib/url/normalize";
 import { RawProfileSchema } from "./schemas";
 import { extractPreloads, parseArchiveResponse, parsePublication } from "./parse";
@@ -22,11 +22,16 @@ export interface HttpClient {
 
 export const safeHttpClient: HttpClient = {
   async get(url, accept) {
-    const res = await withRetry(() => safeFetch(url, { accept, maxBytes: accept === "html" ? 4 * 1024 * 1024 : 3 * 1024 * 1024, allowErrorStatus: true }));
-    if (res.status === 429 || res.status >= 500) {
-      // Surface as transient so withRetry-aware callers can back off.
-      throw new SafeFetchError("http_status", `HTTP ${res.status}`, res.status);
-    }
+    // 429 and 5xx are raised inside the retry loop so they are retried with
+    // backoff (honouring Retry-After). Long waits are left to the job's own backoff.
+    const res = await withRetry(
+      async () => {
+        const r = await safeFetch(url, { accept, maxBytes: accept === "html" ? 4 * 1024 * 1024 : 3 * 1024 * 1024, allowErrorStatus: true });
+        if (r.status === 429 || r.status >= 500) throw new SafeFetchError("http_status", `HTTP ${r.status}`, r.status, parseRetryAfter(r.headers["retry-after"]));
+        return r;
+      },
+      { retries: 2, maxDelayMs: 4000 },
+    );
     return { status: res.status, url: res.url, headers: res.headers, text: res.body.toString("utf8") };
   },
 };
@@ -118,21 +123,21 @@ export class SubstackPublicAdapter implements SourceAdapter {
       res = await this.http.get(url, "json");
     } catch (err) {
       const transient = err instanceof SafeFetchError && ["timeout", "network", "http_status"].includes(err.code);
-      throw new ArchiveError("Couldn't load part of the archive.", transient);
+      throw new ArchiveError("Couldn't load part of the archive.", transient, err instanceof SafeFetchError ? `fetch_${err.code}${err.status ? `_${err.status}` : ""}` : "fetch_unknown");
     }
-    if (res.status === 401 || res.status === 403) throw new ArchiveError("The archive isn't publicly readable.", false);
-    if (res.status >= 400) throw new ArchiveError(`Archive request failed (${res.status}).`, res.status >= 500 || res.status === 429);
+    if (res.status === 401 || res.status === 403) throw new ArchiveError("The archive isn't publicly readable.", false, `http_${res.status}`);
+    if (res.status >= 400) throw new ArchiveError(`Archive request failed (${res.status}).`, res.status >= 500 || res.status === 429, `http_${res.status}`);
     let json: unknown;
     try {
       json = JSON.parse(res.text);
     } catch {
-      throw new ArchiveError("The archive returned an unexpected response.", true);
+      throw new ArchiveError("The archive returned an unexpected response.", true, "invalid_json");
     }
     let parsed;
     try {
       parsed = parseArchiveResponse(json, baseUrl);
     } catch {
-      throw new ArchiveError("Substack's archive format has changed; this publication can't be read right now.", false);
+      throw new ArchiveError("Substack's archive format has changed; this publication can't be read right now.", false, "unknown_shape");
     }
     if (parsed.legacyShape) {
       // Legacy array responses have no cursor; we cannot page further safely.

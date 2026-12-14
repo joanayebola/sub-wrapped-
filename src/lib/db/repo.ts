@@ -440,7 +440,12 @@ export type JobPatch = Partial<
     | "lastError"
     | "reportId"
   >
-> & { finished?: boolean; releaseLease?: boolean };
+> & {
+  finished?: boolean;
+  releaseLease?: boolean;
+  /** Release the lease but keep anyone from claiming the job for this many seconds (backoff). */
+  holdSeconds?: number;
+};
 
 const JOB_COLUMNS: Record<string, string> = {
   status: "status",
@@ -470,8 +475,14 @@ export async function updateJob(id: string, leaseOwner: string, patch: JobPatch,
     set.lease_owner = null;
     set.lease_expires_at = null;
   }
+  if (patch.holdSeconds) {
+    delete set.lease_expires_at;
+    set.lease_owner = null;
+  }
   const rows = await sql`
-    update generation_jobs set ${sql(set)}${patch.finished ? sql`, finished_at = now()` : sql``}
+    update generation_jobs set ${sql(set)}${patch.finished ? sql`, finished_at = now()` : sql``}${
+      patch.holdSeconds ? sql`, lease_expires_at = now() + make_interval(secs => ${patch.holdSeconds})` : sql``
+    }
     where id = ${id} and lease_owner = ${leaseOwner}
     returning id`;
   return rows.length > 0;

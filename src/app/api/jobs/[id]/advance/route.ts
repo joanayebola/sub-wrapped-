@@ -23,5 +23,6 @@ export async function POST(req: Request, ctx: { params: Promise<{ id: string }> 
     const name = job.status === "failed" ? "generation_failed" : "generation_completed";
     await track({ name, sessionId: null, reportId: job.reportId, referrerSlug: job.referrerSlug, props: { status: job.status, pages: job.pagesFetched, cached: job.usedCache } });
   }
-  return Response.json({ job: publicJobView(job) }, { headers: { "cache-control": "no-store" } });
+  // "busy": another worker (after(), cron or another tab) holds the lease; the client should wait.
+  return Response.json({ job: publicJobView(job), busy: result.outcome === "busy" }, { headers: { "cache-control": "no-store" } });
 }

@@ -25,13 +25,15 @@ export function Progress({ jobId }: { jobId: string }) {
     stopped.current = false;
     let failures = 0;
     let last: JobView | null = null;
+    type Polled = JobView & { busy?: boolean };
 
-    async function call(method: "GET" | "POST") {
+    async function call(method: "GET" | "POST"): Promise<Polled | "missing" | "slow"> {
       const res = await fetch(method === "GET" ? `/api/jobs/${jobId}` : `/api/jobs/${jobId}/advance`, { method, cache: "no-store" });
       if (res.status === 404) return "missing" as const;
       if (res.status === 429) return "slow" as const;
       if (!res.ok) throw new Error(String(res.status));
-      return ((await res.json()) as { job: JobView }).job;
+      const data = (await res.json()) as { job: JobView; busy?: boolean };
+      return { ...data.job, busy: !!data.busy };
     }
 
     async function loop() {
@@ -57,7 +59,9 @@ export function Progress({ jobId }: { jobId: string }) {
             return;
           }
           method = "POST";
+          // Back off while another worker holds the job, or while Substack is being retried.
           if (r.retrying) await wait(2500);
+          else if (r.busy) await wait(1500);
         } catch {
           failures++;
           setState({ kind: "offline", job: last });

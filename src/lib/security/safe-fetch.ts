@@ -86,10 +86,22 @@ export function safeLookup(hostname: string, options: { all?: boolean; family?: 
 
 let directAgent: Agent | null = null;
 let proxyAgent: ProxyAgent | null = null;
+let testDispatcher: Dispatcher | null = null;
+
+/** Tests only: route requests through a mock dispatcher (for example undici's MockAgent). */
+export function setDispatcherForTests(d: Dispatcher | null) {
+  testDispatcher = d;
+}
 
 function dispatcher(): Dispatcher {
+  if (testDispatcher) return testDispatcher;
   const proxy = process.env.OUTBOUND_PROXY_URL;
   if (proxy) {
+    // The proxy resolves DNS, so our connect-time IP check can't run. Only
+    // allowed in production when the operator confirms the proxy enforces it.
+    if (process.env.NODE_ENV === "production" && process.env.OUTBOUND_PROXY_ENFORCES_EGRESS !== "true") {
+      throw new SafeFetchError("blocked_host", "Outbound proxy is not allowed without egress enforcement");
+    }
     proxyAgent ??= new ProxyAgent({ uri: proxy, connections: 32 });
     return proxyAgent;
   }
@@ -143,7 +155,7 @@ function release(host: string) {
   if (next) next();
 }
 
-function parseRetryAfter(value: string | undefined): number | undefined {
+export function parseRetryAfter(value: string | undefined): number | undefined {
   if (!value) return undefined;
   const secs = Number(value);
   if (Number.isFinite(secs)) return Math.min(60_000, Math.max(0, secs * 1000));
@@ -249,6 +261,8 @@ export interface RetryOptions {
   retries?: number;
   baseDelayMs?: number;
   sleep?: (ms: number) => Promise<void>;
+  /** Give up instead of waiting longer than this (keeps requests within serverless limits). */
+  maxDelayMs?: number;
 }
 
 const defaultSleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
@@ -270,6 +284,7 @@ export async function withRetry<T>(fn: () => Promise<T>, opts: RetryOptions = {}
       if (!transient || attempt >= retries) throw err;
       const backoff = base * 2 ** attempt;
       const delay = Math.max(e.retryAfterMs ?? 0, backoff + Math.floor(Math.random() * base));
+      if (opts.maxDelayMs !== undefined && delay > opts.maxDelayMs) throw err;
       attempt++;
       await sleep(delay);
     }

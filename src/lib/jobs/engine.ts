@@ -16,7 +16,7 @@ export const LEASE_SECONDS = 45;
 export const DEFAULT_BUDGET_MS = 8_000;
 export const MAX_PAGES_PER_TICK = 15;
 /** Ticks with failures in a row before giving up on the rest of the archive. */
-export const MAX_CONSECUTIVE_FAILURES = 3;
+export const MAX_CONSECUTIVE_FAILURES = 5;
 /** Hard cap on archive pages per job (25 posts each), a guard against runaway loops. */
 export const MAX_PAGES_PER_JOB = 400;
 
@@ -27,7 +27,14 @@ export interface EngineDeps {
   budgetMs?: number;
   maxPagesPerTick?: number;
   leaseOwner?: string;
+  /** Pause between archive pages, to stay polite to Substack. Default PAGE_DELAY_MS. */
+  pageDelayMs?: number;
+  /** Override the retry backoff (tests). */
+  retryHoldSeconds?: number;
 }
+
+/** Pause between consecutive archive pages within a tick. */
+export const PAGE_DELAY_MS = 200;
 
 export type TickOutcome = "advanced" | "busy" | "finished" | "missing";
 
@@ -82,6 +89,10 @@ export async function advanceJob(jobId: string, deps: EngineDeps): Promise<{ out
         await repo.updateJob(job.id, leaseOwner, { releaseLease: true }, sql);
         return { outcome: "advanced", job: await repo.getJob(jobId, sql) };
       }
+      if (pagesThisTick > 0) {
+        const pause = deps.pageDelayMs ?? PAGE_DELAY_MS;
+        if (pause > 0) await new Promise((r) => setTimeout(r, pause));
+      }
       const t0 = Date.now();
       let page;
       try {
@@ -90,11 +101,13 @@ export async function advanceJob(jobId: string, deps: EngineDeps): Promise<{ out
         const transient = err instanceof ArchiveError ? err.transient : true;
         const failures = job.consecutiveFailures + 1;
         await repo.recordSourceFetch(
-          { jobId: job.id, publicationId: publication.id, source: deps.adapter.id, requestPath: "/api/v1/archive", ok: false, itemCount: 0, skippedCount: 0, durationMs: Date.now() - t0, errorCode: transient ? "transient" : "permanent" },
+          { jobId: job.id, publicationId: publication.id, source: deps.adapter.id, requestPath: "/api/v1/archive", ok: false, itemCount: 0, skippedCount: 0, durationMs: Date.now() - t0, errorCode: err instanceof ArchiveError ? err.reason : "unexpected" },
           sql,
         );
         if (transient && failures < MAX_CONSECUTIVE_FAILURES) {
-          await repo.updateJob(job.id, leaseOwner, { consecutiveFailures: failures, lastErrorCode: "archive_retry", lastError: "Retrying part of the archive.", releaseLease: true }, sql);
+          // Back off before anyone (client poll, after(), cron) may try again: 5s, 10s, 20s, 40s.
+          const holdSeconds = deps.retryHoldSeconds ?? Math.min(60, 5 * 2 ** (failures - 1));
+          await repo.updateJob(job.id, leaseOwner, { consecutiveFailures: failures, lastErrorCode: "archive_retry", lastError: "Retrying part of the archive.", releaseLease: true, holdSeconds }, sql);
           return { outcome: "advanced", job: await repo.getJob(jobId, sql) };
         }
         if (job.pagesFetched === 0) {

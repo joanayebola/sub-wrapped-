@@ -17,10 +17,14 @@ const EnvSchema = z.object({
   CRON_SECRET: z.string().min(16).optional(),
   /**
    * Optional egress proxy for outbound fetches (for example a corporate or
-   * sandbox proxy). When set, resolved-IP validation is delegated to the proxy;
-   * hostname and IP-literal checks still apply. Leave unset in production.
+   * sandbox proxy). When set, the proxy resolves DNS, so resolved-IP checks
+   * are delegated to it; hostname and IP-literal checks still apply. Leave
+   * unset in production. Production refuses it unless
+   * OUTBOUND_PROXY_ENFORCES_EGRESS=true confirms the proxy itself blocks
+   * private, loopback and metadata addresses.
    */
   OUTBOUND_PROXY_URL: z.string().url().optional(),
+  OUTBOUND_PROXY_ENFORCES_EGRESS: z.enum(["true", "false"]).optional(),
   /** Default reporting period id, for example "2026". Defaults to the current year. */
   DEFAULT_REPORT_PERIOD: z
     .string()
@@ -45,6 +49,9 @@ export function getEnv(): Env {
   if (env.NODE_ENV === "production") {
     const missing = (["DATABASE_URL", "IP_HASH_SALT", "CRON_SECRET"] as const).filter((k) => !env[k]);
     if (missing.length) throw new Error(`Missing required production environment variables: ${missing.join(", ")}`);
+    if (env.OUTBOUND_PROXY_URL && env.OUTBOUND_PROXY_ENFORCES_EGRESS !== "true") {
+      throw new Error("OUTBOUND_PROXY_URL bypasses resolved-IP checks. Unset it, or set OUTBOUND_PROXY_ENFORCES_EGRESS=true if the proxy blocks private addresses.");
+    }
   }
   cached = env;
   return env;

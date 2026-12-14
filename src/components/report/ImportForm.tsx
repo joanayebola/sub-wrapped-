@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useId, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { btn, card } from "@/components/site/ui";
 import { trackClient } from "@/lib/events/client";
 import { formatInt } from "@/lib/format";
@@ -26,6 +26,13 @@ export function ImportForm({ reportId, hasImport, currentSubscribers }: { report
   const [busy, setBusy] = useState<null | "preview" | "apply" | "remove">(null);
   const [error, setError] = useState<string | null>(null);
   const [done, setDone] = useState<string | null>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
+
+  // A file chosen before the page finished loading doesn't fire onChange; pick it up here.
+  useEffect(() => {
+    const f = inputRef.current?.files?.[0];
+    if (f) pick(f);
+  }, []);
 
   async function send(mode: "preview" | "apply") {
     if (!file) return;
@@ -96,6 +103,7 @@ export function ImportForm({ reportId, hasImport, currentSubscribers }: { report
         </label>
         <input
           id={id}
+          ref={inputRef}
           type="file"
           accept=".csv,text/csv"
           onChange={(e) => pick(e.target.files?.[0] ?? null)}

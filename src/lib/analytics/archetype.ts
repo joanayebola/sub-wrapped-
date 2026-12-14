@@ -73,7 +73,8 @@ export function classifyArchetype(metrics: MetricMap, opts: { elapsedWeeks: numb
       line: "If there was something to say, you said it, and then said the next thing.",
       because: [`${f.perWeek.toFixed(1)} posts a week on average`, `${formatInt(posts)} posts in total`],
       metricIds: ["posts.per_week", "posts.total"],
-      score: clamp((f.perWeek - 3) / 7) * 0.6 + 0.4,
+      // Rarer than a long streak (almost every prolific writer also has one), so it ranks above it.
+      score: 0.96 + clamp((f.perWeek - 3) / 7) * 0.04,
     });
   }
 
