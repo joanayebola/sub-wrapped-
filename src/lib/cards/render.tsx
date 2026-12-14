@@ -10,15 +10,14 @@ import type { SlideSpec } from "@/lib/story/types";
 
 const FONT_DIR = path.join(process.cwd(), "src/assets/fonts");
 
-type FontDef = { name: string; data: ArrayBuffer; weight: 400 | 500 | 700 | 800; style: "normal" };
+type FontDef = { name: string; data: ArrayBuffer; weight: 400 | 500 | 700; style: "normal" };
 let fontsPromise: Promise<FontDef[]> | null = null;
 
 function loadFonts(): Promise<FontDef[]> {
   fontsPromise ??= Promise.all([
-    readFile(path.join(FONT_DIR, "display-800.ttf")).then((b) => ({ name: SATORI_FONTS.display, data: toArrayBuffer(b), weight: 800 as const, style: "normal" as const })),
-    readFile(path.join(FONT_DIR, "text-500.ttf")).then((b) => ({ name: SATORI_FONTS.text, data: toArrayBuffer(b), weight: 500 as const, style: "normal" as const })),
-    readFile(path.join(FONT_DIR, "text-700.ttf")).then((b) => ({ name: SATORI_FONTS.text, data: toArrayBuffer(b), weight: 700 as const, style: "normal" as const })),
-    readFile(path.join(FONT_DIR, "display-800.ttf")).then((b) => ({ name: SATORI_FONTS.text, data: toArrayBuffer(b), weight: 800 as const, style: "normal" as const })),
+    readFile(path.join(FONT_DIR, "sans-700.ttf")).then((b) => ({ name: SATORI_FONTS.display, data: toArrayBuffer(b), weight: 700 as const, style: "normal" as const })),
+    readFile(path.join(FONT_DIR, "sans-500.ttf")).then((b) => ({ name: SATORI_FONTS.text, data: toArrayBuffer(b), weight: 500 as const, style: "normal" as const })),
+    readFile(path.join(FONT_DIR, "sans-700.ttf")).then((b) => ({ name: SATORI_FONTS.text, data: toArrayBuffer(b), weight: 700 as const, style: "normal" as const })),
     readFile(path.join(FONT_DIR, "serif-400.ttf")).then((b) => ({ name: SATORI_FONTS.serif, data: toArrayBuffer(b), weight: 400 as const, style: "normal" as const })),
   ]);
   return fontsPromise;

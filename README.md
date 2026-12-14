@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Subwrapped
 
-## Getting Started
+A year in review for Substack writers. Paste a publication address and Subwrapped reads its public archive, works out what the writer published in a chosen period (a year, a quarter or a month), and turns it into a short story of slides, a summary page and shareable image cards.
 
-First, run the development server:
+Subwrapped is independent and is not affiliated with Substack.
+
+- Free, and no account needed. Ownership of a report is a random cookie.
+- Real data only. Every number comes from Substack's public archive or from a subscriber export the writer uploads. Numbers that can't be worked out are shown as unavailable, never as zero.
+- Private numbers stay private. Subscriber figures from an import are kept out of share links unless the owner chooses to include them, and raw subscriber rows are never stored.
+
+## Quick start
+
+Needs Node 22 or newer.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+cp .env.example .env.local      # then fill in the values
+npm run db:dev                  # local Postgres (PGlite) on port 54329, in another terminal
+npm run db:migrate
+npm run dev                     # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Generating a report fetches live data from Substack, so the machine needs outbound HTTPS access to `*.substack.com` and to the custom domains of the publications you try.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Script | What it does |
+| --- | --- |
+| `npm run dev` | Next.js dev server |
+| `npm run build` / `npm start` | Production build and server |
+| `npm run lint` | ESLint |
+| `npm run typecheck` | `tsc --noEmit` |
+| `npm test` | Vitest: unit tests plus integration tests against an in-process Postgres (PGlite) |
+| `npm run test:e2e` | Playwright on a mobile and a desktop browser, against `npm start`. Tests tagged `@network` use a real publication; skip them with `--grep-invert @network` |
+| `npm run db:dev` | Local Postgres-compatible server (PGlite) in `.data/pglite` |
+| `npm run db:migrate` | Applies `supabase/migrations/*.sql` to `MIGRATION_DATABASE_URL` or `DATABASE_URL` |
+| `npm run check` | Lint, typecheck and unit tests |
 
-## Learn More
+## Documentation
 
-To learn more about Next.js, take a look at the following resources:
+| Document | Contents |
+| --- | --- |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | Modules, request flow, durable jobs, database |
+| [DATA_SOURCES.md](DATA_SOURCES.md) | What Substack exposes publicly, verified against live publications |
+| [METRIC_DEFINITIONS.md](METRIC_DEFINITIONS.md) | Every statistic, how it is calculated, exact or estimated, and the personality rules |
+| [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) | Site and slide design rules, colours with contrast ratios, type, motion |
+| [SECURITY.md](SECURITY.md) | Outbound fetch protection, ownership, sharing, imports, retention |
+| [DEPLOYMENT.md](DEPLOYMENT.md) | Vercel and Supabase setup, environment variables, cron |
+| [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) | Phases, what is done and verified, what isn't |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Next.js 16 (App Router, Cache Components), TypeScript (strict), Tailwind CSS 4, Framer Motion, Recharts, Zod, Postgres (Supabase in production, PGlite locally) via postgres.js, `next/og` (Satori and Resvg) for image cards, PapaParse, Vitest and Playwright.

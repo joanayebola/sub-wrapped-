@@ -12,6 +12,6 @@ export const btn = {
 export const field =
   "block w-full min-h-12 rounded-sm border-2 border-ink bg-surface px-3 text-[1rem] text-ink placeholder:text-[#5b6672]";
 
-export const h1 = "font-display text-[2.4rem] leading-[1.02] font-extrabold tracking-[-0.02em] sm:text-[3.6rem]";
-export const h2 = "font-display text-[1.75rem] leading-[1.1] font-extrabold tracking-[-0.01em] sm:text-[2.2rem]";
+export const h1 = "font-display text-[2.4rem] leading-[1.02] font-bold tracking-[-0.02em] sm:text-[3.6rem]";
+export const h2 = "font-display text-[1.75rem] leading-[1.1] font-bold tracking-[-0.01em] sm:text-[2.2rem]";
 export const card = "rounded-sm border border-line bg-surface";

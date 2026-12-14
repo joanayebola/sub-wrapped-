@@ -119,7 +119,7 @@ function Headline({ ctx, text, i = 0, maxLines = 3, base }: { ctx: Ctx; text: st
   const size = fitFontSize(text, { base: base ?? (ctx.compact ? 84 : 100), min: 44, width, maxLines, charWidth: 0.54 });
   const r = reveal(ctx, i);
   return (
-    <div className={r.className} style={{ ...r.style, fontFamily: ctx.fonts.display, fontWeight: 800, fontSize: size, lineHeight: 1.02, letterSpacing: -size * 0.025 }}>
+    <div className={r.className} style={{ ...r.style, fontFamily: ctx.fonts.display, fontWeight: 700, fontSize: size, lineHeight: 1.02, letterSpacing: -size * 0.025 }}>
       {text}
     </div>
   );
@@ -146,7 +146,7 @@ function BigStat({ ctx, value, label, i = 1, base }: { ctx: Ctx; value: string; 
   const r = reveal(ctx, i);
   return (
     <div className={r.className} style={flex({ ...r.style, flexDirection: "column", marginTop: ctx.compact ? 10 : 20 })}>
-      <div style={{ fontFamily: ctx.fonts.display, fontWeight: 800, fontSize: size, lineHeight: 0.92, letterSpacing: -size * 0.03, fontVariantNumeric: "tabular-nums" }}>
+      <div style={{ fontFamily: ctx.fonts.display, fontWeight: 700, fontSize: size, lineHeight: 0.92, letterSpacing: -size * 0.03 }}>
         {ctx.renderStat ? ctx.renderStat(value) : value}
       </div>
       {label ? <div style={{ fontSize: ctx.compact ? 34 : 40, fontWeight: 700, marginTop: 10 }}>{label}</div> : null}
@@ -202,7 +202,7 @@ function Intro({ ctx, slide }: { ctx: Ctx; slide: SlideOf<"intro"> }) {
   const r0 = reveal(ctx, 0);
   return (
     <div style={flex({ flexDirection: "column", flex: 1 })}>
-      <div className={r0.className} style={{ ...r0.style, fontFamily: ctx.fonts.display, fontWeight: 800, fontSize: yearSize, lineHeight: 0.85, letterSpacing: -yearSize * 0.04 }}>
+      <div className={r0.className} style={{ ...r0.style, fontFamily: ctx.fonts.display, fontWeight: 700, fontSize: yearSize, lineHeight: 0.85, letterSpacing: -yearSize * 0.04 }}>
         {d.periodLabel}
       </div>
       <div style={{ marginTop: ctx.compact ? 18 : 30, display: "flex" }}>
@@ -295,7 +295,7 @@ function WordsSlide({ ctx, slide }: { ctx: Ctx; slide: SlideOf<"words"> }) {
 function ReadingSlide({ ctx, slide }: { ctx: Ctx; slide: SlideOf<"reading"> }) {
   const d = slide.data;
   const row = (left: string, right: string, strong = false) => (
-    <div style={flex({ justifyContent: "space-between", alignItems: "baseline", fontSize: strong ? (ctx.compact ? 56 : 66) : ctx.compact ? 36 : 42, fontWeight: strong ? 800 : 500, fontFamily: strong ? ctx.fonts.display : ctx.fonts.text, color: ctx.theme.cardFg, marginTop: strong ? 18 : 6 })}>
+    <div style={flex({ justifyContent: "space-between", alignItems: "baseline", fontSize: strong ? (ctx.compact ? 56 : 66) : ctx.compact ? 36 : 42, fontWeight: strong ? 700 : 500, fontFamily: strong ? ctx.fonts.display : ctx.fonts.text, color: ctx.theme.cardFg, marginTop: strong ? 18 : 6 })}>
       <div>{left}</div>
       <div style={{ fontVariantNumeric: "tabular-nums" }}>{right}</div>
     </div>
@@ -444,7 +444,7 @@ function TopicsSlide({ ctx, slide }: { ctx: Ctx; slide: SlideOf<"topics"> }) {
           const r = reveal(ctx, i + 1);
           return (
             <div key={t.label} className={r.className} style={flex({ ...r.style, alignItems: "baseline", justifyContent: "space-between", gap: 24 })}>
-              <div style={{ fontFamily: ctx.fonts.display, fontWeight: 800, fontSize: size, lineHeight: 1.02, letterSpacing: -size * 0.02 }}>{clampText(t.label, 28)}</div>
+              <div style={{ fontFamily: ctx.fonts.display, fontWeight: 700, fontSize: size, lineHeight: 1.02, letterSpacing: -size * 0.02 }}>{clampText(t.label, 28)}</div>
               <div style={{ fontSize: 30, fontWeight: 700, fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" }}>{`${formatInt(t.posts)} posts`}</div>
             </div>
           );
@@ -589,7 +589,7 @@ function PersonalitySlide({ ctx, slide }: { ctx: Ctx; slide: SlideOf<"personalit
   return (
     <div style={flex({ flexDirection: "column", flex: 1 })}>
       <div style={{ fontSize: ctx.compact ? 36 : 42, fontWeight: 700 }}>{slide.headline}</div>
-      <div className={r1.className} style={{ ...r1.style, fontFamily: ctx.fonts.display, fontWeight: 800, fontSize: nameSize, lineHeight: 0.98, letterSpacing: -nameSize * 0.03, marginTop: 16 }}>
+      <div className={r1.className} style={{ ...r1.style, fontFamily: ctx.fonts.display, fontWeight: 700, fontSize: nameSize, lineHeight: 0.98, letterSpacing: -nameSize * 0.03, marginTop: 16 }}>
         {a.name}
       </div>
       <Support ctx={ctx} text={a.line} />
@@ -612,7 +612,7 @@ function PersonalitySlide({ ctx, slide }: { ctx: Ctx; slide: SlideOf<"personalit
 
 function SummarySlide({ ctx, slide }: { ctx: Ctx; slide: SlideOf<"summary"> }) {
   const d = slide.data;
-  const rows = d.rows.slice(0, ctx.compact ? 7 : ctx.format === "story" ? 11 : 9);
+  const rows = d.rows.slice(0, ctx.format === "story" ? 11 : 6);
   const paperW = ctx.w - ctx.pad * 2;
   const rowSize = ctx.compact ? 32 : 36;
   return (
@@ -620,12 +620,12 @@ function SummarySlide({ ctx, slide }: { ctx: Ctx; slide: SlideOf<"summary"> }) {
       <Headline ctx={ctx} text={slide.headline} maxLines={2} base={ctx.compact ? 70 : 84} />
       <div {...rv(ctx, 1, flex({ flexDirection: "column", marginTop: ctx.compact ? 20 : 36, flex: 1 }))}>
         <div style={flex({ flexDirection: "column", background: "#ffffff", color: "#101216", padding: ctx.compact ? "32px 44px 20px" : "44px 56px 28px" })}>
-          <div style={{ fontFamily: ctx.fonts.display, fontWeight: 800, fontSize: ctx.compact ? 40 : 46, lineHeight: 1.05 }}>{clampText(d.publicationName, 48)}</div>
+          <div style={{ fontFamily: ctx.fonts.display, fontWeight: 700, fontSize: ctx.compact ? 40 : 46, lineHeight: 1.05 }}>{clampText(d.publicationName, 48)}</div>
           <div style={{ fontSize: 28, fontWeight: 500, marginTop: 6, marginBottom: ctx.compact ? 14 : 22 }}>{d.periodLabel}</div>
           {rows.map((r) => (
             <div key={r.label} style={flex({ justifyContent: "space-between", alignItems: "baseline", gap: 24, paddingTop: ctx.compact ? 9 : 13, paddingBottom: ctx.compact ? 9 : 13, borderTop: "3px dashed #101216", fontSize: rowSize })}>
               <div style={{ fontWeight: 500 }}>{r.label}</div>
-              <div style={{ fontWeight: 800, fontFamily: ctx.fonts.display, fontVariantNumeric: "tabular-nums", textAlign: "right" }}>{clampText(r.value, 26)}</div>
+              <div style={{ fontWeight: 700, fontFamily: ctx.fonts.display, textAlign: "right" }}>{clampText(r.value, 26)}</div>
             </div>
           ))}
           <div style={{ fontSize: 26, fontWeight: 700, marginTop: 18, borderTop: "3px solid #101216", paddingTop: 16 }}>Thank you for writing.</div>
@@ -655,7 +655,7 @@ function LandscapeCard(props: SlideCanvasProps & { theme: SlideTheme; w: number;
     <div style={flex({ width: w, height: h, background: theme.bg, color: theme.fg, padding: pad, flexDirection: "column", fontFamily: fonts.text })}>
       <div style={flex({ flex: 1, gap: 40 })}>
         <div style={flex({ flexDirection: "column", width: leftW, justifyContent: "center" })}>
-          <div style={{ fontFamily: fonts.display, fontWeight: 800, fontSize: hSize, lineHeight: 1.02, letterSpacing: -hSize * 0.02 }}>{headline}</div>
+          <div style={{ fontFamily: fonts.display, fontWeight: 700, fontSize: hSize, lineHeight: 1.02, letterSpacing: -hSize * 0.02 }}>{headline}</div>
           {summaryRows.length ? (
             <div style={flex({ flexDirection: "column", marginTop: 20, gap: 6 })}>
               {summaryRows.map((r) => (
@@ -666,7 +666,7 @@ function LandscapeCard(props: SlideCanvasProps & { theme: SlideTheme; w: number;
         </div>
         {stat ? (
           <div style={flex({ flex: 1, flexDirection: "column", justifyContent: "center" })}>
-            <div style={{ fontFamily: fonts.display, fontWeight: 800, fontSize: sSize, lineHeight: 0.95, letterSpacing: -sSize * 0.03 }}>{stat}</div>
+            <div style={{ fontFamily: fonts.display, fontWeight: 700, fontSize: sSize, lineHeight: 0.95, letterSpacing: -sSize * 0.03 }}>{stat}</div>
             {statLabel ? <div style={{ fontSize: 30, fontWeight: 700, marginTop: 10 }}>{statLabel}</div> : null}
           </div>
         ) : null}

@@ -3,7 +3,7 @@ import { bestTextOn, contrastRatio, INK, PAPER } from "./contrast";
 /**
  * Slide grounds. One flat colour per slide (Flyer Carousel rule), text in ink
  * or paper by computed contrast, one graphic accent per ground. Ratios are
- * asserted in tests/unit/design.test.ts; all text pairs are at least 4.5:1.
+ * asserted in tests/unit/design-and-slides.test.ts; all text pairs are at least 4.5:1.
  */
 export type ThemeId = "cobalt" | "lemon" | "signal" | "night" | "tangerine" | "sky" | "mint" | "violet" | "pink" | "lime" | "paper" | "brand";
 

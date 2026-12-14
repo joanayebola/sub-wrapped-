@@ -12,7 +12,7 @@ export default function Home() {
     <>
       <section className="mx-auto max-w-6xl px-5 pt-12 pb-14 sm:pt-20">
         <h1 className={`${h1} max-w-3xl`}>
-          Your year on Substack, <span className="bg-[#ffd43b] px-1 box-decoration-clone">told back to you</span>.
+          Your year on Substack, <span className="underline decoration-[#ffd43b] decoration-[0.32em] underline-offset-[-0.14em] [text-decoration-skip-ink:none]">told back to you</span>.
         </h1>
         <p className="mt-5 max-w-2xl text-[1.15rem] text-muted">
           Paste your publication&apos;s address. Subwrapped reads your public archive and turns it into a short story you can flick through and share: how much you wrote, when you wrote it, what readers liked.

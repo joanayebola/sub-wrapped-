@@ -26,7 +26,7 @@ async function Share({ params }: { params: Params }) {
     <>
       <ReportNav id={report.id} current="share" title={title} />
       <div className="mx-auto max-w-4xl px-5 pt-8">
-        <h1 className="font-display text-[2rem] leading-tight font-extrabold sm:text-[2.6rem]">Share your Wrapped</h1>
+        <h1 className="font-display text-[2rem] leading-tight font-bold sm:text-[2.6rem]">Share your Wrapped</h1>
         <p className="mt-3 max-w-2xl text-[1.05rem]">
           A share link shows the slides you pick, as they are right now. Anyone with the link can see them. Revoke it whenever you like and it stops working straight away.
         </p>

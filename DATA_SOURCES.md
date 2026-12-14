@@ -5,7 +5,7 @@ Everything in this document was checked against live responses on 14 December 20
 | Publication | Address | Why it was chosen |
 | --- | --- | --- |
 | Marcus on AI | garymarcus.substack.com | Standard subdomain; mixes free, subscriber-only and paid posts |
-| Lenny's Newsletter | www.lennysnewsletter.com | Custom domain, large archive, podcast enabled |
+| Lenny's Newsletter | www.lennysnewsletter.com | Custom domain, large archive. Podcast enabled, but the episodes are not in the `/archive` feed (0 `podcast` posts in 2026), so its report shows no audio slide |
 | Slow Boring | www.slowboring.com | Custom domain, several authors, 81% paid posts, 644 posts in 2026 |
 | Dwarkesh Podcast | www.dwarkesh.com | Podcast-first publication |
 | Letters from an American | heathercoxrichardson.substack.com | Very large archive (861 posts in 2026), audio and video |
@@ -34,7 +34,14 @@ Works on `*.substack.com` and on custom domains (the custom domain serves the sa
 - Pages run newest to oldest. We stop when the oldest post on a page predates the reporting period, or when `nextCursor` is missing (start of archive).
 - `nextCursor=` (the response key name) is silently ignored and returns page one again. The adapter guards against this by refusing to accept a page whose newest post is not older than the previous page's oldest (loop detection).
 
-**Speed and limits.** 35 sequential pages (861 posts) took 8.8 s. We saw no 429s and no rate-limit headers (`x-ratelimit-*`, `retry-after`) in about 120 requests. Responses come through Cloudflare (`server: cloudflare`, `cf-cache-status`) with `x-served-by: Substack`. Substack publishes no limit, so the adapter assumes one exists: one request at a time per publication, at most 4 concurrent requests per host per server instance, 10 s timeout, 3 retries with exponential backoff and jitter, and `Retry-After` honoured on 429 and 503.
+**Speed and limits.** 35 sequential pages (861 posts) took 8.8 s, and about 120 requests during research drew no 429s or rate-limit headers (`x-ratelimit-*`, `retry-after`). A full crawl of The Free Press (103 pages, 2,546 posts in 2026) without pacing **did** draw `429 Too Many Requests` after roughly 90 rapid pages. Responses come through Cloudflare (`server: cloudflare`, `cf-cache-status`) with `x-served-by: Substack`. Substack publishes no limit, so the adapter is deliberately polite:
+
+- One request at a time per publication (cursor pages are sequential anyway), with 200 ms between pages.
+- At most 4 concurrent requests per host per server instance; 10 s timeout per request.
+- 429 and 5xx are retried twice in-request with exponential backoff and jitter, honouring `Retry-After` (capped at 4 s).
+- If a page still fails, the job releases its lease and holds for `min(60, 5 × 2^(n−1))` seconds before trying again. After 5 consecutive failures the job finishes as **partial**, never as complete, and the report says which part of the period is covered.
+
+With this pacing the same Free Press crawl completed (103 pages, 0 errors).
 
 **Fields per post** (every field checked across all seven publications; "always" means no nulls in the 2026 sample)
 

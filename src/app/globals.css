@@ -22,8 +22,8 @@
   --color-danger: #b42318;
   --color-ok: #087a52;
 
-  --font-display: var(--nf-display), "Arial Black", sans-serif;
-  --font-sans: var(--nf-text), "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--nf-sans), "Arial Black", sans-serif;
+  --font-sans: var(--nf-sans), "Helvetica Neue", Arial, sans-serif;
   --font-serif: var(--nf-serif), Georgia, serif;
 
   --radius-sm: 4px;
@@ -71,7 +71,7 @@ body {
 /* Long-form prose (privacy, terms, FAQ). */
 .prose-sw h2 {
   font-family: var(--font-display);
-  font-weight: 800;
+  font-weight: 700;
   font-size: 1.5rem;
   line-height: 1.2;
   margin: 2.25rem 0 0.75rem;

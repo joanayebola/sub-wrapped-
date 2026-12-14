@@ -36,7 +36,7 @@ async function Summary({ params }: { params: Params }) {
     <>
       <ReportNav id={report.id} current="summary" title={title} />
       <div className="mx-auto max-w-4xl px-5 pt-8">
-        <h1 className="font-display text-[2rem] leading-tight font-extrabold sm:text-[2.6rem]">Every number, and where it came from</h1>
+        <h1 className="font-display text-[2rem] leading-tight font-bold sm:text-[2.6rem]">Every number, and where it came from</h1>
         <p className="mt-3 max-w-2xl text-muted">
           {period.label}
           {report.periodComplete ? "" : `, up to ${through}`}. Times and days use {report.timezone.replace(/_/g, " ")}. Generated{" "}

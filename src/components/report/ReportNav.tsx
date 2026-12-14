@@ -11,7 +11,7 @@ export function ReportNav({ id, current, title }: { id: string; current: (typeof
   return (
     <div className="border-b border-line">
       <div className="mx-auto flex max-w-6xl flex-col gap-1 px-5 pt-4 sm:flex-row sm:items-end sm:justify-between">
-        <p className="truncate font-display text-[1.15rem] font-extrabold">{title}</p>
+        <p className="truncate font-display text-[1.15rem] font-bold">{title}</p>
         <nav aria-label="Report" className="-mx-2 flex overflow-x-auto">
           {TABS.map((t) => (
             <Link

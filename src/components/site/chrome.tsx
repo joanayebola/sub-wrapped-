@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export function Wordmark({ className = "" }: { className?: string }) {
   return (
-    <span className={`inline-flex items-center gap-2 font-display text-[1.35rem] font-extrabold tracking-tight ${className}`}>
+    <span className={`inline-flex items-center gap-2 font-display text-[1.35rem] font-bold tracking-tight ${className}`}>
       <svg width="30" height="22" viewBox="0 0 30 22" aria-hidden="true">
         <rect x="1.5" y="1.5" width="27" height="19" rx="2" fill="#ffd43b" stroke="currentColor" strokeWidth="3" />
         <path d="M3 3 L15 12 L27 3" fill="none" stroke="currentColor" strokeWidth="3" strokeLinejoin="round" />

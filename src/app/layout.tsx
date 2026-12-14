@@ -1,13 +1,13 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, Newsreader } from "next/font/google";
+import { Newsreader, Radio_Canada_Big } from "next/font/google";
 import { SiteFooter, SiteHeader } from "@/components/site/chrome";
 import { appUrl } from "@/lib/site";
 import "./globals.css";
 
-// Bricolage Grotesque carries display and UI; Newsreader is the reading face
-// for quoted post titles. Both chosen for character (see DESIGN_SYSTEM.md).
-const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--nf-display", display: "swap", weight: ["400", "500", "700", "800"] });
-const text = Bricolage_Grotesque({ subsets: ["latin"], variable: "--nf-text", display: "swap", weight: ["400", "500", "700"] });
+// Radio Canada Big carries display and UI: a broadcaster's sans with open,
+// slightly squared letters that suit "dispatches". Newsreader, a serif drawn for
+// news reading, sets quoted post titles. Two families, self-hosted by next/font.
+const sans = Radio_Canada_Big({ subsets: ["latin"], variable: "--nf-sans", display: "swap" });
 const serif = Newsreader({ subsets: ["latin"], variable: "--nf-serif", display: "swap", weight: ["400"], style: ["normal", "italic"] });
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-GB" className={`${display.variable} ${text.variable} ${serif.variable}`}>
+    <html lang="en-GB" className={`${sans.variable} ${serif.variable}`}>
       <body className="flex min-h-dvh flex-col">
         <a href="#main" className="skip-link">
           Skip to content

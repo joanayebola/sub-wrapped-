@@ -161,7 +161,7 @@ function Found({ pub, firstYear }: { pub: Publication; firstYear: number }) {
           <img src={pub.logoSrc} alt="" width={64} height={64} className="h-16 w-16 shrink-0 rounded-sm border border-line object-cover" referrerPolicy="no-referrer" />
         ) : null}
         <div className="min-w-0">
-          <p className="font-display text-[1.5rem] leading-tight font-extrabold break-words">{pub.name}</p>
+          <p className="font-display text-[1.5rem] leading-tight font-bold break-words">{pub.name}</p>
           {pub.tagline ? <p className="mt-1 text-muted">{pub.tagline}</p> : null}
           <p className="mt-2 text-[0.95rem] text-muted">
             {[pub.authorName ? `By ${pub.authorName}` : null, pub.contributors > 1 ? `${pub.contributors} contributors` : null, since ? `On Substack since ${since}` : null, pub.hostname].filter(Boolean).join(". ")}

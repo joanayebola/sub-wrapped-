@@ -24,7 +24,7 @@ async function Enhance({ params }: { params: Params }) {
     <>
       <ReportNav id={report.id} current="enhance" title={title} />
       <div className="mx-auto max-w-2xl px-5 pt-8">
-        <h1 className="font-display text-[2rem] leading-tight font-extrabold sm:text-[2.6rem]">Add your subscriber numbers</h1>
+        <h1 className="font-display text-[2rem] leading-tight font-bold sm:text-[2.6rem]">Add your subscriber numbers</h1>
         <p className="mt-3 text-[1.05rem]">
           Substack doesn&apos;t show subscriber counts publicly. If you upload the subscriber CSV from your own Substack export, we can add how many people joined during {period.label} and your best month for sign-ups.
         </p>

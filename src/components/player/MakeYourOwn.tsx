@@ -10,7 +10,7 @@ export function MakeYourOwn({ slug }: { slug: string }) {
   useEffect(() => rememberReferrer(slug), [slug]);
   return (
     <section aria-labelledby="own" className="mx-auto mt-12 max-w-2xl px-5 text-center">
-      <h2 id="own" className="font-display text-[1.6rem] font-extrabold">
+      <h2 id="own" className="font-display text-[1.6rem] font-bold">
         Write on Substack?
       </h2>
       <p className="mt-2 text-muted">Make one for your own publication. Free, no account, no password.</p>

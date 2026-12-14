@@ -52,7 +52,7 @@ async function PublicWrapped({ params }: { params: Params }) {
   return (
     <>
       <div className="mx-auto max-w-6xl px-5 pt-6">
-        <h1 className="font-display text-[1.5rem] leading-tight font-extrabold sm:text-[1.9rem]">
+        <h1 className="font-display text-[1.5rem] leading-tight font-bold sm:text-[1.9rem]">
           {payload.publication.name}: {payload.periodLabel}, wrapped
         </h1>
         <p className="mt-1 text-[0.95rem] text-muted">
