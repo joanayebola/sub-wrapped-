@@ -1,0 +1,730 @@
+{
+ "posts": [
+  {
+   "id": 228363362,
+   "slug": "could-the-huang-trump-affair-turn",
+   "canonical_url": "https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn",
+   "title": "Could the Huang-Trump Affair turn out to be the worst scandal in American history?",
+   "subtitle": "Infidelity and threats to national security may have just been the start",
+   "description": "Infidelity and threats to national security may have just been the start",
+   "post_date": "2026-12-08T06:28:03.046Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 349,
+   "reaction_count": 289,
+   "comment_count": 114,
+   "child_comment_count": 59,
+   "restacks": 44,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "You already know that the Jensen Huang\u2013Alice Huang affair was a very bad idea.",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!bqmT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80f0abc6-c6b3-49c8-9e83-4bd0a2c721b0_1668x1708.jpeg"
+  },
+  {
+   "id": 227701888,
+   "slug": "jensen-huangs-timeline-may-be-falling",
+   "canonical_url": "https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling",
+   "title": "Jensen Huang\u2019s timeline may be falling apart",
+   "subtitle": "As I write this, Nvidia\u2019s CEO Jensen Huang is testifying live in the US Senate. Senator Warren opened the proceedings by calling him a liar. Both parties are grilling him.",
+   "description": "As I write this, Nvidia\u2019s CEO Jensen Huang is testifying live in the US Senate. Senator Warren opened the proceedings by calling him a liar. Both parties are grilling him.",
+   "post_date": "2026-12-03T17:07:36.060Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 56,
+   "reaction_count": 210,
+   "comment_count": 123,
+   "child_comment_count": 49,
+   "restacks": 22,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "Here\u2019s a particularly important update from the trial, from The New York Times:",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!Pj04!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60863326-0210-4fb6-9bd0-b040204bb9e3_1025x864.png"
+  },
+  {
+   "id": 227524175,
+   "slug": "something-appears-to-be-rotten-in",
+   "canonical_url": "https://garymarcus.substack.com/p/something-appears-to-be-rotten-in",
+   "title": "Something appears to be rotten in the state of Nvidia",
+   "subtitle": "The main thing we learned yesterday is that we are unlikely to hear the full truth anytime soon ",
+   "description": "The main thing we learned yesterday is that we are unlikely to hear the full truth anytime soon",
+   "post_date": "2026-12-02T16:44:23.739Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 738,
+   "reaction_count": 316,
+   "comment_count": 28,
+   "child_comment_count": 14,
+   "restacks": 59,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "Something is rotten in the State of Denmark",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!Oa9E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2c8dd14-953c-4543-9586-e097954ca818_1492x1063.jpeg"
+  },
+  {
+   "id": 227410903,
+   "slug": "generative-ais-total-addressable",
+   "canonical_url": "https://garymarcus.substack.com/p/generative-ais-total-addressable",
+   "title": "Generative AI\u2019s \u201cTotal Addressable Profitable Market\u201d remains low",
+   "subtitle": "Tech stocks may be back up (to some degree), but profits aren\u2019t",
+   "description": "Tech stocks may be back up (to some degree), but profits aren\u2019t",
+   "post_date": "2026-12-01T21:21:41.564Z",
+   "type": "newsletter",
+   "audience": "only_subscribers",
+   "wordcount": 736,
+   "reaction_count": 202,
+   "comment_count": 99,
+   "child_comment_count": 41,
+   "restacks": 32,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "IPO\u2019s nowadays love to glorify the \u201cTotal Addressable Market\u201d (TAM) for their products, a figure, common in the investor world and IPOs, that often reminds me of late-night bullshit college bullshit sessions. \u201cLike, what if the entire world used our product, and like nothing else? [takes a toke]\u201d.",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/youtube/w_728,c_limit/Gh7SoG6Lm-U"
+  },
+  {
+   "id": 226360241,
+   "slug": "breaking-employees-at-openai-and",
+   "canonical_url": "https://garymarcus.substack.com/p/breaking-employees-at-openai-and",
+   "title": "BREAKING: Employees at OpenAI and Anthropic are panicking",
+   "subtitle": "And it\u2019s not about stock prices",
+   "description": "And it\u2019s not about stock prices",
+   "post_date": "2026-11-24T16:06:27.967Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 489,
+   "reaction_count": 586,
+   "comment_count": 319,
+   "child_comment_count": 140,
+   "restacks": 104,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "For several years I have worried about the fact that, as I once put it, LLMs are like \u201cbull[s] in a china shop, reckless and hard to control.\u201d",
+   "publication_id": 888615,
+   "cover_image": "https://substack-post-media.s3.amazonaws.com/public/images/4b7f24e8-679d-4133-9d6f-2b5420fb0b3f_1580x1792.jpeg"
+  },
+  {
+   "id": 226354621,
+   "slug": "breaking-when-it-comes-to-generative",
+   "canonical_url": "https://garymarcus.substack.com/p/breaking-when-it-comes-to-generative",
+   "title": "Breaking: When it comes to generative AI, the bump from rehiring Jensen doesn\u2019t appear to be holding",
+   "subtitle": "And Anthropic has dropped below its IPO price",
+   "description": "And Anthropic has dropped below its IPO price",
+   "post_date": "2026-11-24T15:06:30.949Z",
+   "type": "newsletter",
+   "audience": "only_subscribers",
+   "wordcount": 265,
+   "reaction_count": 189,
+   "comment_count": 40,
+   "child_comment_count": 22,
+   "restacks": 19,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "Humpty Dumpty sat on a wall.",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!aL0S!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8928e867-e0a8-4715-8444-46bffb2dce80_574x1128.jpeg"
+  },
+  {
+   "id": 226231653,
+   "slug": "could-jensengate-take-down-the-president",
+   "canonical_url": "https://garymarcus.substack.com/p/could-jensengate-take-down-the-president",
+   "title": "Could Jensengate take down the President?",
+   "subtitle": "Two cynical speculations have already been confirmed, and you can bet your last dollar the incoming Congress is going to take an interest",
+   "description": "Some cynical speculations have already been confirmed, and you can bet your last dollar the incoming Congress is going to take an interest",
+   "post_date": "2026-11-23T18:46:14.252Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 212,
+   "reaction_count": 285,
+   "comment_count": 126,
+   "child_comment_count": 66,
+   "restacks": 53,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": null,
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!twoK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2124898979632795648.jpg"
+  },
+  {
+   "id": 226215522,
+   "slug": "breaking-jensen-is-back-and-the-market",
+   "canonical_url": "https://garymarcus.substack.com/p/breaking-jensen-is-back-and-the-market",
+   "title": "Breaking: Jensen is back. And the market is way up. But things will never be the same.",
+   "subtitle": "In lieu of writing about the stunning news, here\u2019s a 5 minute guest appearance that I just did on CNN International. ",
+   "description": "In lieu of writing about the stunning news, here\u2019s a 5 minute guest appearance that I just did on CNN International.",
+   "post_date": "2026-11-23T16:38:04.635Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 350,
+   "reaction_count": 247,
+   "comment_count": 91,
+   "child_comment_count": 63,
+   "restacks": 43,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "Breaking: Nvidia\u2019s board just reinstated Jensen Huang, all but saying that The White House pressured them into it:",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!a6lM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa943f98c-0ff6-473f-b2e7-ecb32640b160_1622x1023.png"
+  },
+  {
+   "id": 226034848,
+   "slug": "levent-alpoge-has-solved-the-riemann",
+   "canonical_url": "https://garymarcus.substack.com/p/levent-alpoge-has-solved-the-riemann",
+   "title": "Levent Alp\u00f6ge has solved the Riemann Hypothesis with help of Claude! What does it mean?",
+   "subtitle": "And why isn\u2018t it immediately rescuing the market?",
+   "description": "And why isn\u2018t it immediately rescuing the market?",
+   "post_date": "2026-11-22T18:37:02.762Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 609,
+   "reaction_count": 379,
+   "comment_count": 233,
+   "child_comment_count": 87,
+   "restacks": 47,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "The stunning news Friday, just after the market closed, was that Levent Alp\u00f6ge appears to have proven the Riemann Hypothesis with the help of Anthropic\u2019s Claude.",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!-jYB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F51fdd6f6-b68f-4d5b-82a3-377334dbad28_1473x646.png"
+  },
+  {
+   "id": 225796219,
+   "slug": "breaking-anthropic-stock-is-crashing",
+   "canonical_url": "https://garymarcus.substack.com/p/breaking-anthropic-stock-is-crashing",
+   "title": "Breaking: Anthropic stock is crashing, and AI stocks have lost over 50% in 5 months.",
+   "subtitle": "Anthropic, which dropped steadily after its opening yesterday, is set to drop nearly 10% more at the opening bell. ",
+   "description": "Anthropic, which dropped steadily after its opening yesterday, is set to drop nearly 10% more at the opening bell.",
+   "post_date": "2026-11-20T14:20:06.500Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 258,
+   "reaction_count": 366,
+   "comment_count": 139,
+   "child_comment_count": 61,
+   "restacks": 57,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "[Dear readers, apologies for yesterday\u2019s glitchy mess; it turns out that doing 96 hours of nonstop media after a 48-hour ground-stop-laden journey home is exhausting. Posting between interviews was not my best idea.]",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!E_uA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c34e0bf-d490-4c62-aaa8-ec292cec8041_1757x988.png"
+  },
+  {
+   "id": 225696938,
+   "slug": "breaking-it-doesnt-look-anthropics",
+   "canonical_url": "https://garymarcus.substack.com/p/breaking-it-doesnt-look-anthropics",
+   "title": "Breaking: It doesn\u2019t look Anthropic\u2019s IPO is going to save the tech industry",
+   "subtitle": "Another rough day on Wall Street",
+   "description": "Another rough day on Wall Street",
+   "post_date": "2026-11-19T20:36:26.459Z",
+   "type": "newsletter",
+   "audience": "only_subscribers",
+   "wordcount": 274,
+   "reaction_count": 236,
+   "comment_count": 62,
+   "child_comment_count": 26,
+   "restacks": 43,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "For weeks, a lot of folks in the tech industry that I shall not name have been hoping that Anthropic would give the steadily declining tech market a shot in the arm.",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!hx38!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe0d7f544-a458-480f-8b13-4fc6acaaf2f3_698x1279.png"
+  },
+  {
+   "id": 225508496,
+   "slug": "is-anthropics-ipo-a-bad-bet-both",
+   "canonical_url": "https://garymarcus.substack.com/p/is-anthropics-ipo-a-bad-bet-both",
+   "title": "Is Anthropic\u2019s IPO a bad bet, both for investors and society?",
+   "subtitle": "What the bull cases leaves out",
+   "description": "What the bull case leaves out",
+   "post_date": "2026-11-18T21:45:04.726Z",
+   "type": "newsletter",
+   "audience": "only_paid",
+   "wordcount": 1268,
+   "reaction_count": 156,
+   "comment_count": 48,
+   "child_comment_count": 31,
+   "restacks": 19,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "From the person who told you that Oracle was at \u201cpeak bubble\u201d when it was trading at over $300 (today\u2019s price is around $115), here\u2019s why I (not a professional investor so just giving my own reasoning!) have my doubts about the high valuation for the upcoming Anthropic IPO.",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!COtC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHXU6qwJaEAAS76o.jpg"
+  },
+  {
+   "id": 225343416,
+   "slug": "wake-up-americas-infrastructure-is",
+   "canonical_url": "https://garymarcus.substack.com/p/wake-up-americas-infrastructure-is",
+   "title": "Wake up! America\u2019s infrastructure is melting. And AI appears to be partly responsible.",
+   "subtitle": "Hundreds of companies have been hit. Shit is getting very real.",
+   "description": "Hundreds of companies have been hit. Shit is getting very real.",
+   "post_date": "2026-11-17T14:21:39.954Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 533,
+   "reaction_count": 472,
+   "comment_count": 178,
+   "child_comment_count": 101,
+   "restacks": 93,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "Last week I got stuck in Newark for almost 48 hours (and had to rent a car for the final hours of my cross-country journey) in part because of the nationwide FAA ground stop. Yesterday United Airlines had a separate outage. A few days before that Microsoft Outlook went down for something like 24 hours.",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!c77-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F24f78575-fc16-4f41-9e7a-db44a736978e_1394x1809.png"
+  },
+  {
+   "id": 225239548,
+   "slug": "is-there-a-case-for-impeaching-trump",
+   "canonical_url": "https://garymarcus.substack.com/p/is-there-a-case-for-impeaching-trump",
+   "title": "Is there a case for impeaching Trump over Jensengate?",
+   "subtitle": "We need to know more, but there\u2019s definitely enough smoke now to warrant an investigation",
+   "description": "We need to know more, but there\u2019s definitely enough smoke now to warrant an investigation",
+   "post_date": "2026-11-16T19:34:40.032Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 352,
+   "reaction_count": 197,
+   "comment_count": 77,
+   "child_comment_count": 52,
+   "restacks": 31,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "I wouldn\u2019t urge impeaching Trump over Jensengate yet, but I would certainly investigate. And I am willing to bet the incoming Congress will feel the same way.",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!e5RV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHXPuoqhWgAEfYOD.jpg"
+  },
+  {
+   "id": 225209018,
+   "slug": "game-over-man",
+   "canonical_url": "https://garymarcus.substack.com/p/game-over-man",
+   "title": "Game over, man?",
+   "subtitle": "Sure looks like the bubble has finally popped",
+   "description": "Looks like the bubble has finally popped",
+   "post_date": "2026-11-16T16:29:36.723Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 496,
+   "reaction_count": 402,
+   "comment_count": 27,
+   "child_comment_count": 15,
+   "restacks": 58,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "Oracle is down around 61% since I declared the excitement around its deal with OpenAI \u201cpeak bubble\u201d last September, and Ben Thompson of Stratechery just wrote an \u201cobituary\u201d, declaring that \u201cThe demise of Jensen Huang was the end of a great many things, including Nvidia\u2019s long-term prospects, the Al bubble, and the exceptional way in which the U.S. viewe\u2026",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!XMyH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69774c20-1e39-468a-82ae-773bfcde35e1_2393x948.jpeg"
+  },
+  {
+   "id": 224824795,
+   "slug": "what-could-possibly-go-wrong-nationwide",
+   "canonical_url": "https://garymarcus.substack.com/p/what-could-possibly-go-wrong-nationwide",
+   "title": "What could possibly go wrong? Nationwide FAA Ground Stop edition",
+   "subtitle": "A sign of things to come?",
+   "description": "A sign of things to come?",
+   "post_date": "2026-11-14T00:20:10.924Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 208,
+   "reaction_count": 472,
+   "comment_count": 142,
+   "child_comment_count": 86,
+   "restacks": 79,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "Breaking news from EWR, where I have basically spent most of the last 36 hours (forgive me if I am, as the kids might say, hella grouchy):",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!5lOZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2121355005919936512.jpg"
+  },
+  {
+   "id": 224765694,
+   "slug": "the-great-generative-ai-unraveling",
+   "canonical_url": "https://garymarcus.substack.com/p/the-great-generative-ai-unraveling",
+   "title": "The great Generative AI unraveling",
+   "subtitle": "Things are starting to fall apart",
+   "description": "Things are starting to fall apart",
+   "post_date": "2026-11-13T18:26:49.001Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 766,
+   "reaction_count": 475,
+   "comment_count": 181,
+   "child_comment_count": 79,
+   "restacks": 62,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "Since August of 2023, I have been warning that, financially, generative AI might turn out to be a dud.",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!dOYc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHXA68M7bAAAd7Tx.png"
+  },
+  {
+   "id": 224607381,
+   "slug": "jensen-huang-resigns",
+   "canonical_url": "https://garymarcus.substack.com/p/jensen-huang-resigns",
+   "title": "Jensen Huang resigns.",
+   "subtitle": "The future of Nvidia and the AI industry is uncertain",
+   "description": "The future of Nvidia and the AI industry is uncertain",
+   "post_date": "2026-11-12T14:44:04.763Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 436,
+   "reaction_count": 362,
+   "comment_count": 23,
+   "child_comment_count": 18,
+   "restacks": 63,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "Jensen has resigned.",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!2JKF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7909dec9-c165-4380-b6d8-df018e6099f2_2377x1231.png"
+  },
+  {
+   "id": 224589004,
+   "slug": "breaking-eli-lilly-ceo-becomes-latest",
+   "canonical_url": "https://garymarcus.substack.com/p/breaking-eli-lilly-ceo-becomes-latest",
+   "title": "Breaking: Eli Lilly CEO becomes latest to push back on Dario Amodei\u2019s ludicrous, Elizabeth Holmes-like medical claims",
+   "subtitle": "Where is Nathan Fielder when you need him?",
+   "description": "Where is Nathan Fielder when you need him?",
+   "post_date": "2026-11-12T12:25:55.205Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 357,
+   "reaction_count": 526,
+   "comment_count": 156,
+   "child_comment_count": 97,
+   "restacks": 87,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "Moments after I posted my essay on why I couldn\u2019t touch Anthropic\u2019s IPO with a ten-foot pole, Anthropic\u2019s CEO gave me (and everyone else) a reason to run away as fast as possible: a video tied to the IPO launch in which he made a bunch of overpromise about medicine that would have made Elizabeth Holmes blush.",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!Diua!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2120233136420270080.jpg"
+  },
+  {
+   "id": 224531192,
+   "slug": "jensen-is-reportedly-about-to-get",
+   "canonical_url": "https://garymarcus.substack.com/p/jensen-is-reportedly-about-to-get",
+   "title": "Jensen is reportedly about to get fired",
+   "subtitle": "Things may get really really crazy really fast",
+   "description": "Things may get really really crazy really fast",
+   "post_date": "2026-11-11T23:53:06.078Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 158,
+   "reaction_count": 255,
+   "comment_count": 111,
+   "child_comment_count": 53,
+   "restacks": 35,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "Jensen has been a busy fellow.",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!y8Sa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd0afd532-6993-48ce-8d61-9da57e585e7d_1291x1492.png"
+  },
+  {
+   "id": 224296707,
+   "slug": "just-say-no-to-anthropics-ipo",
+   "canonical_url": "https://garymarcus.substack.com/p/just-say-no-to-anthropics-ipo",
+   "title": "Just say no to Anthropic\u2019s IPO",
+   "subtitle": "I am not an investment advisor, and you must make your own investment decisions, but this is why I personally would not touch their IPO.",
+   "description": "I am not an investment advisor, and you must make your own investment decisions, but this is why I personally would not touch their IPO.",
+   "post_date": "2026-11-10T14:37:21.292Z",
+   "type": "newsletter",
+   "audience": "only_subscribers",
+   "wordcount": 830,
+   "reaction_count": 335,
+   "comment_count": 103,
+   "child_comment_count": 51,
+   "restacks": 55,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "After a bumbling start \u2026",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!vYnC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fnews_img%2F2120131203344826368%2FeI2agzh_%3Fformat%3Djpg%26name%3Dorig"
+  },
+  {
+   "id": 224138637,
+   "slug": "jensen-is-cooked",
+   "canonical_url": "https://garymarcus.substack.com/p/jensen-is-cooked",
+   "title": "Jensen is cooked",
+   "subtitle": "Not by the affair itself but by the receipts he left. There\u2019s no moving past this.",
+   "description": "Not by the affair itself but by the receipts he left. There\u2019s no moving past this.",
+   "post_date": "2026-11-09T12:47:02.058Z",
+   "type": "newsletter",
+   "audience": "only_subscribers",
+   "wordcount": 641,
+   "reaction_count": 360,
+   "comment_count": 178,
+   "child_comment_count": 83,
+   "restacks": 55,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "What will really do Jensen Huang in is not all the pictures surfacing:",
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!ufdD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHWqkkF9aAAAKEpb.jpg"
+  },
+  {
+   "id": 224088080,
+   "slug": "the-huang-affair-what-did-they-know",
+   "canonical_url": "https://garymarcus.substack.com/p/the-huang-affair-what-did-they-know",
+   "title": "The Huang Affair: What did they know and when did they know it?",
+   "subtitle": "None of this was on my bingo card. And the world economy may hang in the balance.",
+   "description": "None of this was on my bingo card",
+   "post_date": "2026-11-09T02:04:38.062Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 459,
+   "reaction_count": 492,
+   "comment_count": 206,
+   "child_comment_count": 92,
+   "restacks": 90,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": null,
+   "publication_id": 888615,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!IUy4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FG23lLZSbAAEoesM.jpg"
+  },
+  {
+   "id": 223762059,
+   "slug": "the-markets-dropped-25-trillion-yesterday",
+   "canonical_url": "https://garymarcus.substack.com/p/the-markets-dropped-25-trillion-yesterday",
+   "title": "The markets dropped $2.5 trillion yesterday. What happens next?",
+   "subtitle": "5 predictions",
+   "description": "5 predictions",
+   "post_date": "2026-11-06T13:55:04.726Z",
+   "type": "newsletter",
+   "audience": "only_subscribers",
+   "wordcount": 700,
+   "reaction_count": 249,
+   "comment_count": 80,
+   "child_comment_count": 43,
+   "restacks": 45,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "Yesterday\u2019s $2.5 trillion drop \u2026",
+   "publication_id": 888615,
+   "cover_image": "https://substack-post-media.s3.amazonaws.com/public/images/b1b6aa9d-8fab-4eb6-bccb-b1ab7de141ac_1599x703.jpeg"
+  },
+  {
+   "id": 223645207,
+   "slug": "breaking-mayhem-in-the-market",
+   "canonical_url": "https://garymarcus.substack.com/p/breaking-mayhem-in-the-market",
+   "title": "Breaking: Mayhem in the market \ud83e\udee7",
+   "subtitle": "The Generative AI bubble may finally have popped.",
+   "description": "The Generative AI bubble may finally have popped.",
+   "post_date": "2026-11-05T17:13:47.015Z",
+   "type": "newsletter",
+   "audience": "only_paid",
+   "wordcount": 687,
+   "reaction_count": 156,
+   "comment_count": 20,
+   "child_comment_count": 9,
+   "restacks": 29,
+   "publishedBylines": [
+    {
+     "id": 14807526,
+     "name": "Gary Marcus",
+     "handle": "garymarcus"
+    }
+   ],
+   "postTags": [],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "I am old enough to remember when I posted this yesterday on X and got a huge amount of shit for it, from Sabine Hossenfelder and a slew of bots and tech bros:",
+   "publication_id": 888615,
+   "cover_image": "https://substack-post-media.s3.amazonaws.com/public/images/d636727e-cf6e-46d8-a9cb-196547749d01_2379x1429.jpeg"
+  }
+ ],
+ "nextCursor": "eyJwb3N0X2RhdGUiOiIyMDI2LTExLTA1VDE3OjEzOjQ3LjAxNTYzNloifQ=="
+}

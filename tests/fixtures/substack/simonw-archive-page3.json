@@ -1,0 +1,1270 @@
+{
+ "posts": [
+  {
+   "id": 182744353,
+   "slug": "a-new-way-to-extract-detailed-transcripts",
+   "canonical_url": "https://simonw.substack.com/p/a-new-way-to-extract-detailed-transcripts",
+   "title": "A new way to extract detailed transcripts from Claude Code",
+   "subtitle": "and How Rob Pike got spammed with an AI slop \u201cact of kindness\u201d",
+   "description": "and How Rob Pike got spammed with an AI slop \u201cact of kindness\u201d",
+   "post_date": "2025-12-28T04:05:15.105Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 9126,
+   "reaction_count": 82,
+   "comment_count": 6,
+   "child_comment_count": 6,
+   "restacks": 9,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "cc10eec8-990b-4d01-b09b-302bb2c7179b",
+     "name": "anthropic",
+     "slug": "anthropic"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!_so_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb2a58308-1716-45bc-90d5-55fbd740b105_1000x1577.jpeg"
+  },
+  {
+   "id": 181850341,
+   "slug": "openai-are-quietly-adopting-skills",
+   "canonical_url": "https://simonw.substack.com/p/openai-are-quietly-adopting-skills",
+   "title": "OpenAI are quietly adopting skills, now available in ChatGPT and Codex CLI",
+   "subtitle": "Plus using coding agents to port Rust to Python and then Python to JavaScript",
+   "description": "Plus using coding agents to port Rust to Python and then Python to JavaScript",
+   "post_date": "2025-12-17T02:44:15.309Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 5467,
+   "reaction_count": 60,
+   "comment_count": 3,
+   "child_comment_count": 3,
+   "restacks": 7,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "509c1de2-fffb-42fe-9e49-112352b66bf9",
+     "name": "openai",
+     "slug": "openai"
+    },
+    {
+     "id": "79a5bc7f-2916-4bb8-9e81-a2644492c496",
+     "name": "python",
+     "slug": "python"
+    },
+    {
+     "id": "cc10eec8-990b-4d01-b09b-302bb2c7179b",
+     "name": "anthropic",
+     "slug": "anthropic"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!dkb5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fee5248cd-f530-4b5b-9dbc-f52cf699aec5_768x512.jpeg"
+  },
+  {
+   "id": 181388314,
+   "slug": "gpt-52-and-useful-patterns-for-building",
+   "canonical_url": "https://simonw.substack.com/p/gpt-52-and-useful-patterns-for-building",
+   "title": "GPT 5.2 and useful patterns for building HTML tools",
+   "subtitle": "Plus a YouTube video, a podcast appearance and more",
+   "description": "Plus a YouTube video, a podcast appearance and more",
+   "post_date": "2025-12-12T05:56:12.133Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 9177,
+   "reaction_count": 44,
+   "comment_count": 4,
+   "child_comment_count": 4,
+   "restacks": 3,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "509c1de2-fffb-42fe-9e49-112352b66bf9",
+     "name": "openai",
+     "slug": "openai"
+    },
+    {
+     "id": "79a5bc7f-2916-4bb8-9e81-a2644492c496",
+     "name": "python",
+     "slug": "python"
+    },
+    {
+     "id": "cc10eec8-990b-4d01-b09b-302bb2c7179b",
+     "name": "anthropic",
+     "slug": "anthropic"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!HJNI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F81103759-72a6-4dd6-a3e6-eeb8ce06ecfd_800x462.png"
+  },
+  {
+   "id": 179888259,
+   "slug": "claude-opus-45-and-why-evaluating",
+   "canonical_url": "https://simonw.substack.com/p/claude-opus-45-and-why-evaluating",
+   "title": "Claude Opus 4.5, and why evaluating new LLMs is increasingly difficult",
+   "subtitle": "Plus Nano Banana Pro is the best available image generation model",
+   "description": "Plus Nano Banana Pro is the best available image generation model",
+   "post_date": "2025-11-25T04:13:34.946Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 7251,
+   "reaction_count": 72,
+   "comment_count": 9,
+   "child_comment_count": 9,
+   "restacks": 7,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "509c1de2-fffb-42fe-9e49-112352b66bf9",
+     "name": "openai",
+     "slug": "openai"
+    },
+    {
+     "id": "6c61aeb3-0c53-4cb8-a738-3aabf3d06bfe",
+     "name": "gemini",
+     "slug": "gemini"
+    },
+    {
+     "id": "cc10eec8-990b-4d01-b09b-302bb2c7179b",
+     "name": "anthropic",
+     "slug": "anthropic"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!8mhQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F24398bae-09fc-41cf-b77e-d5211e0f7549_800x700.jpeg"
+  },
+  {
+   "id": 179382753,
+   "slug": "trying-out-gemini-3-pro-with-audio",
+   "canonical_url": "https://simonw.substack.com/p/trying-out-gemini-3-pro-with-audio",
+   "title": "Trying out Gemini 3 Pro with audio transcription and a new pelican benchmark",
+   "subtitle": "Plus what happens if AI labs train for pelicans riding bicycles?",
+   "description": "Plus what happens if AI labs train for pelicans riding bicycles?",
+   "post_date": "2025-11-19T18:51:55.417Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 6385,
+   "reaction_count": 31,
+   "comment_count": 4,
+   "child_comment_count": 4,
+   "restacks": 3,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "6c61aeb3-0c53-4cb8-a738-3aabf3d06bfe",
+     "name": "gemini",
+     "slug": "gemini"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!_5mG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F609eec99-b96c-4004-ac97-0e690fa9d55f_800x640.png"
+  },
+  {
+   "id": 178612377,
+   "slug": "code-research-projects-with-async",
+   "canonical_url": "https://simonw.substack.com/p/code-research-projects-with-async",
+   "title": "Code research projects with async coding agents like Claude Code and Codex",
+   "subtitle": "Plus reverse engineering Codex CLI to get GPT-5-Codex-Mini to draw me a pelican",
+   "description": "Plus reverse engineering Codex CLI to get GPT-5-Codex-Mini to draw me a pelican",
+   "post_date": "2025-11-11T16:35:57.624Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 6763,
+   "reaction_count": 34,
+   "comment_count": 4,
+   "child_comment_count": 4,
+   "restacks": 2,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "509c1de2-fffb-42fe-9e49-112352b66bf9",
+     "name": "openai",
+     "slug": "openai"
+    },
+    {
+     "id": "cc10eec8-990b-4d01-b09b-302bb2c7179b",
+     "name": "anthropic",
+     "slug": "anthropic"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!bNDF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F70283ab3-e1b1-41e8-bc76-6e87752e08b7_3550x2063.png"
+  },
+  {
+   "id": 178141074,
+   "slug": "a-new-sql-powered-permissions-system",
+   "canonical_url": "https://simonw.substack.com/p/a-new-sql-powered-permissions-system",
+   "title": "A new SQL-powered permissions system in Datasette 1.0a20",
+   "subtitle": "Plus MCP on the file system and security updates for Datasette 0.65.x",
+   "description": "Plus MCP on the file system and security updates for Datasette 0.65.x",
+   "post_date": "2025-11-06T01:19:03.899Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 4580,
+   "reaction_count": 11,
+   "comment_count": 2,
+   "child_comment_count": 2,
+   "restacks": 0,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "2619ff91-5fa7-4258-a544-c661baf160b7",
+     "name": "datasette",
+     "slug": "datasette"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!07jZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe8da2760-4c24-4b6d-a921-ec50df0d2fd4_2352x1942.jpeg"
+  },
+  {
+   "id": 177847253,
+   "slug": "new-prompt-injection-papers-agents",
+   "canonical_url": "https://simonw.substack.com/p/new-prompt-injection-papers-agents",
+   "title": "New prompt injection papers: Agents Rule of Two and The Attacker Moves Second",
+   "subtitle": "Plus hacking the WiFi-enabled color screen GitHub Universe conference badge",
+   "description": "Plus hacking the WiFi-enabled color screen GitHub Universe conference badge",
+   "post_date": "2025-11-03T01:01:27.874Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 5446,
+   "reaction_count": 46,
+   "comment_count": 2,
+   "child_comment_count": 2,
+   "restacks": 5,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "509c1de2-fffb-42fe-9e49-112352b66bf9",
+     "name": "openai",
+     "slug": "openai"
+    },
+    {
+     "id": "cc10eec8-990b-4d01-b09b-302bb2c7179b",
+     "name": "anthropic",
+     "slug": "anthropic"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substack-post-media.s3.amazonaws.com/public/images/80974841-a7dc-4c27-a8b2-13ab8cda03e6_1200x600.jpeg"
+  },
+  {
+   "id": 176989617,
+   "slug": "building-a-tool-to-copy-paste-share",
+   "canonical_url": "https://simonw.substack.com/p/building-a-tool-to-copy-paste-share",
+   "title": "Building a tool to copy-paste share terminal sessions using Claude Code for web",
+   "subtitle": "Plus Living dangerously with Claude, and prompt injection risks for ChatGPT Atlas",
+   "description": "Plus Living dangerously with Claude, and prompt injection risks for ChatGPT Atlas",
+   "post_date": "2025-10-24T06:50:52.723Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 3528,
+   "reaction_count": 36,
+   "comment_count": 3,
+   "child_comment_count": 3,
+   "restacks": 1,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "509c1de2-fffb-42fe-9e49-112352b66bf9",
+     "name": "openai",
+     "slug": "openai"
+    },
+    {
+     "id": "67d6d9d5-3432-42d6-ade1-4f4b9d0ecf7d",
+     "name": "claude",
+     "slug": "claude"
+    },
+    {
+     "id": "cc10eec8-990b-4d01-b09b-302bb2c7179b",
+     "name": "anthropic",
+     "slug": "anthropic"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!R5I0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F40b03bd0-2325-412a-9320-529db118d6bf_1920x1928.jpeg"
+  },
+  {
+   "id": 176741952,
+   "slug": "claude-code-for-web-a-new-asynchronous",
+   "canonical_url": "https://simonw.substack.com/p/claude-code-for-web-a-new-asynchronous",
+   "title": "Claude Code for web - a new asynchronous coding agent from Anthropic",
+   "subtitle": "Plus OpenAI's new browser, and getting DeepSeek-OCR working on an NVIDIA Spark via brute force",
+   "description": "Plus OpenAI's new browser, and getting DeepSeek-OCR working on an NVIDIA Spark via brute force",
+   "post_date": "2025-10-21T22:46:14.624Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 5273,
+   "reaction_count": 56,
+   "comment_count": 3,
+   "child_comment_count": 3,
+   "restacks": 4,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "509c1de2-fffb-42fe-9e49-112352b66bf9",
+     "name": "openai",
+     "slug": "openai"
+    },
+    {
+     "id": "67d6d9d5-3432-42d6-ade1-4f4b9d0ecf7d",
+     "name": "claude",
+     "slug": "claude"
+    },
+    {
+     "id": "cc10eec8-990b-4d01-b09b-302bb2c7179b",
+     "name": "anthropic",
+     "slug": "anthropic"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!sL93!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a30d41b-a861-480a-891d-e42c54ff0b72_1322x996.jpeg"
+  },
+  {
+   "id": 176459746,
+   "slug": "claude-skills-are-awesome-maybe-a",
+   "canonical_url": "https://simonw.substack.com/p/claude-skills-are-awesome-maybe-a",
+   "title": "Claude Skills are awesome, maybe a bigger deal than MCP",
+   "subtitle": "Plus Claude Haiku 4.5",
+   "description": "Plus Claude Haiku 4.5",
+   "post_date": "2025-10-17T23:47:01.447Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 3165,
+   "reaction_count": 355,
+   "comment_count": 13,
+   "child_comment_count": 13,
+   "restacks": 28,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "cc10eec8-990b-4d01-b09b-302bb2c7179b",
+     "name": "anthropic",
+     "slug": "anthropic"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substack-post-media.s3.amazonaws.com/public/images/47dcd73a-5c5e-4319-82b7-24cd38091570_2054x1036.jpeg"
+  },
+  {
+   "id": 176243016,
+   "slug": "nvidia-dgx-spark-great-hardware-early",
+   "canonical_url": "https://simonw.substack.com/p/nvidia-dgx-spark-great-hardware-early",
+   "title": "NVIDIA DGX Spark: great hardware, early days for the ecosystem",
+   "subtitle": "Plus Claude can write complete Datasette plugins now",
+   "description": "Plus Claude can write complete Datasette plugins now",
+   "post_date": "2025-10-15T15:40:17.739Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 7002,
+   "reaction_count": 29,
+   "comment_count": 3,
+   "child_comment_count": 3,
+   "restacks": 0,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "79a5bc7f-2916-4bb8-9e81-a2644492c496",
+     "name": "python",
+     "slug": "python"
+    },
+    {
+     "id": "cc10eec8-990b-4d01-b09b-302bb2c7179b",
+     "name": "anthropic",
+     "slug": "anthropic"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!a4DH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F24204e7e-880d-4b80-8b88-fd959be4e25d_2016x1512.jpeg"
+  },
+  {
+   "id": 175594917,
+   "slug": "vibe-engineering",
+   "canonical_url": "https://simonw.substack.com/p/vibe-engineering",
+   "title": "Vibe engineering",
+   "subtitle": "Plus news from OpenAI DevDay, GPT-5 Pro, gpt-image-1-mini, and Python 3.14",
+   "description": "Plus news from OpenAI DevDay, GPT-5 Pro, gpt-image-1-mini, and Python 3.14",
+   "post_date": "2025-10-08T05:51:07.210Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 3026,
+   "reaction_count": 84,
+   "comment_count": 9,
+   "child_comment_count": 9,
+   "restacks": 5,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "509c1de2-fffb-42fe-9e49-112352b66bf9",
+     "name": "openai",
+     "slug": "openai"
+    },
+    {
+     "id": "79a5bc7f-2916-4bb8-9e81-a2644492c496",
+     "name": "python",
+     "slug": "python"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!z5uG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4e56a540-1957-41e3-a3e7-bc3287b64bfa_800x533.png"
+  },
+  {
+   "id": 175385777,
+   "slug": "embracing-the-parallel-coding-agent",
+   "canonical_url": "https://simonw.substack.com/p/embracing-the-parallel-coding-agent",
+   "title": "Embracing the parallel coding agent lifestyle",
+   "subtitle": "Plus prompt injection attacks against Sora 2 cameos and notes on DSPy and Litestream 0.5.0",
+   "description": "Plus prompt injection attacks against Sora 2 cameos and notes on DSPy and Litestream 0.5.0",
+   "post_date": "2025-10-06T00:48:46.344Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 1884,
+   "reaction_count": 61,
+   "comment_count": 6,
+   "child_comment_count": 6,
+   "restacks": 9,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!wXWe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fed90603b-69cc-47d5-82fd-2d78e8568ab8_2318x1320.jpeg"
+  },
+  {
+   "id": 175129011,
+   "slug": "designing-agentic-loops",
+   "canonical_url": "https://simonw.substack.com/p/designing-agentic-loops",
+   "title": "Designing agentic loops",
+   "subtitle": "Plus coding agent PR stats and AI-assisted tooling that finds genuine security issues in curl",
+   "description": "Plus coding agent PR stats and AI-assisted tooling that finds genuine security issues in curl",
+   "post_date": "2025-10-02T18:01:06.672Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 2899,
+   "reaction_count": 57,
+   "comment_count": 1,
+   "child_comment_count": 0,
+   "restacks": 5,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!dRos!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdb99e9d0-bc49-43b3-b64b-c1a8b7f565b9_1844x992.jpeg"
+  },
+  {
+   "id": 174897509,
+   "slug": "claude-sonnet-45-is-probably-the",
+   "canonical_url": "https://simonw.substack.com/p/claude-sonnet-45-is-probably-the",
+   "title": "Claude Sonnet 4.5 is probably the \u201cbest coding model in the world\u201d (at least for now)",
+   "subtitle": "Plus video models are zero-shot learners and reasoners",
+   "description": "Plus video models are zero-shot learners and reasoners",
+   "post_date": "2025-09-30T03:44:25.341Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 3364,
+   "reaction_count": 50,
+   "comment_count": 1,
+   "child_comment_count": 1,
+   "restacks": 4,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "67d6d9d5-3432-42d6-ade1-4f4b9d0ecf7d",
+     "name": "claude",
+     "slug": "claude"
+    },
+    {
+     "id": "cc10eec8-990b-4d01-b09b-302bb2c7179b",
+     "name": "anthropic",
+     "slug": "anthropic"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!vdlB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb10b34ce-c154-4c44-abdd-c4771c1c5e78_800x533.png"
+  },
+  {
+   "id": 174566415,
+   "slug": "gpt-5-codex-plus-updated-gemini-25",
+   "canonical_url": "https://simonw.substack.com/p/gpt-5-codex-plus-updated-gemini-25",
+   "title": "GPT-5-Codex, plus updated Gemini 2.5 Flash and Flash Lite",
+   "subtitle": "And a flurry of new models from Qwen",
+   "description": "And a flurry of new models from Qwen",
+   "post_date": "2025-09-25T20:42:03.037Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 4277,
+   "reaction_count": 31,
+   "comment_count": 0,
+   "child_comment_count": 0,
+   "restacks": 0,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "509c1de2-fffb-42fe-9e49-112352b66bf9",
+     "name": "openai",
+     "slug": "openai"
+    },
+    {
+     "id": "6c61aeb3-0c53-4cb8-a738-3aabf3d06bfe",
+     "name": "gemini",
+     "slug": "gemini"
+    },
+    {
+     "id": "dfea94b3-e6cd-4e1e-80dc-35376e255ff1",
+     "name": "qwen",
+     "slug": "qwen"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "GPT-5-Codex 2025-09-23",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!2XfR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fef02d2e7-cab4-43a0-b57d-5a284bbc51ff_800x600.png"
+  },
+  {
+   "id": 173969272,
+   "slug": "i-think-agent-may-finally-have-a",
+   "canonical_url": "https://simonw.substack.com/p/i-think-agent-may-finally-have-a",
+   "title": "I think \"agent\" may finally have a widely enough agreed upon definition to be useful jargon now",
+   "subtitle": "Plus GPT-5-Codex, Qwen3-Next-80B, Claude Memory and more",
+   "description": "Plus GPT-5-Codex, Qwen3-Next-80B, Claude Memory and more",
+   "post_date": "2025-09-18T19:56:17.311Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 5689,
+   "reaction_count": 81,
+   "comment_count": 6,
+   "child_comment_count": 6,
+   "restacks": 7,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "509c1de2-fffb-42fe-9e49-112352b66bf9",
+     "name": "openai",
+     "slug": "openai"
+    },
+    {
+     "id": "6c61aeb3-0c53-4cb8-a738-3aabf3d06bfe",
+     "name": "gemini",
+     "slug": "gemini"
+    },
+    {
+     "id": "cc10eec8-990b-4d01-b09b-302bb2c7179b",
+     "name": "anthropic",
+     "slug": "anthropic"
+    },
+    {
+     "id": "dfea94b3-e6cd-4e1e-80dc-35376e255ff1",
+     "name": "qwen",
+     "slug": "qwen"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substack-post-media.s3.amazonaws.com/public/images/6e67f4f0-4fb2-4d9d-9ead-af57948274c4_1200x600.jpeg"
+  },
+  {
+   "id": 173209654,
+   "slug": "claudes-new-code-interpreter",
+   "canonical_url": "https://simonw.substack.com/p/claudes-new-code-interpreter",
+   "title": "Claude's new Code Interpreter",
+   "subtitle": "Plus: Recreating the Apollo AI adoption rate chart with GPT-5, Python and Pyodide",
+   "description": "Plus: Recreating the Apollo AI adoption rate chart with GPT-5, Python and Pyodide",
+   "post_date": "2025-09-09T19:04:43.149Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 6525,
+   "reaction_count": 35,
+   "comment_count": 2,
+   "child_comment_count": 2,
+   "restacks": 3,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "3e199148-6482-40c6-9fcc-e5cfcfc83af7",
+     "name": "chatgpt",
+     "slug": "chatgpt"
+    },
+    {
+     "id": "509c1de2-fffb-42fe-9e49-112352b66bf9",
+     "name": "openai",
+     "slug": "openai"
+    },
+    {
+     "id": "67d6d9d5-3432-42d6-ade1-4f4b9d0ecf7d",
+     "name": "claude",
+     "slug": "claude"
+    },
+    {
+     "id": "af7eb9d2-83dc-4dbc-890b-56434696bbe7",
+     "name": "google",
+     "slug": "google"
+    },
+    {
+     "id": "cc10eec8-990b-4d01-b09b-302bb2c7179b",
+     "name": "anthropic",
+     "slug": "anthropic"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substack-post-media.s3.amazonaws.com/public/images/4e59af46-7bfa-47be-a656-3757112ad795_1400x1000.jpeg"
+  },
+  {
+   "id": 172997980,
+   "slug": "gpt-5-thinking-in-chatgpt-aka-research",
+   "canonical_url": "https://simonw.substack.com/p/gpt-5-thinking-in-chatgpt-aka-research",
+   "title": "GPT-5 Thinking in ChatGPT (aka Research Goblin) is shockingly good at search",
+   "subtitle": "And why the $1.5bn Anthropic books settlement may count as a win for Anthropic",
+   "description": "And why the $1.5bn Anthropic books settlement may count as a win for Anthropic",
+   "post_date": "2025-09-07T06:41:09.544Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 5163,
+   "reaction_count": 57,
+   "comment_count": 3,
+   "child_comment_count": 2,
+   "restacks": 5,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "509c1de2-fffb-42fe-9e49-112352b66bf9",
+     "name": "openai",
+     "slug": "openai"
+    },
+    {
+     "id": "cc10eec8-990b-4d01-b09b-302bb2c7179b",
+     "name": "anthropic",
+     "slug": "anthropic"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!Uye2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F352f046e-7989-45dd-aa18-1dd4445a0032_660x1195.jpeg"
+  },
+  {
+   "id": 172532048,
+   "slug": "v-and-a-east-storehouse-and-operation",
+   "canonical_url": "https://simonw.substack.com/p/v-and-a-east-storehouse-and-operation",
+   "title": "V&A East Storehouse and Operation Mincemeat in London",
+   "subtitle": "Plus DeepSeek 3.1, gpt-realtime, and prompt injection against browser agents",
+   "description": "Plus DeepSeek 3.1, gpt-realtime, and prompt injection against browser agents",
+   "post_date": "2025-09-02T00:48:33.986Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 4244,
+   "reaction_count": 22,
+   "comment_count": 0,
+   "child_comment_count": 0,
+   "restacks": 2,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "509c1de2-fffb-42fe-9e49-112352b66bf9",
+     "name": "openai",
+     "slug": "openai"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!lzMF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fce5a407e-d8eb-46db-91c9-0c709d66336a_2856x2142.jpeg"
+  },
+  {
+   "id": 171490211,
+   "slug": "prompt-injections-as-far-as-the-eye",
+   "canonical_url": "https://simonw.substack.com/p/prompt-injections-as-far-as-the-eye",
+   "title": "Prompt injections as far as the eye can see",
+   "subtitle": "Plus open weight LLM performance across providers, Qwen Image Edit, Gemma 3 270M",
+   "description": "Plus open weight LLM performance across providers, Qwen Image Edit, Gemma 3 270M",
+   "post_date": "2025-08-21T14:26:21.802Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 6766,
+   "reaction_count": 39,
+   "comment_count": 0,
+   "child_comment_count": 0,
+   "restacks": 4,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "509c1de2-fffb-42fe-9e49-112352b66bf9",
+     "name": "openai",
+     "slug": "openai"
+    },
+    {
+     "id": "cc10eec8-990b-4d01-b09b-302bb2c7179b",
+     "name": "anthropic",
+     "slug": "anthropic"
+    },
+    {
+     "id": "dfea94b3-e6cd-4e1e-80dc-35376e255ff1",
+     "name": "qwen",
+     "slug": "qwen"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!KfVG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0598a09d-121c-4a03-958a-855fb99af0be_1248x832.jpeg"
+  },
+  {
+   "id": 170750696,
+   "slug": "llm-027-with-gpt-5-and-improved-tool",
+   "canonical_url": "https://simonw.substack.com/p/llm-027-with-gpt-5-and-improved-tool",
+   "title": "LLM 0.27, with GPT-5 and improved tool calling",
+   "subtitle": "Qwen3-4B-Thinking: \"This is art - pelicans don't ride bikes!\"",
+   "description": "Qwen3-4B-Thinking: \"This is art - pelicans don't ride bikes!\"",
+   "post_date": "2025-08-12T03:44:40.186Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 6749,
+   "reaction_count": 23,
+   "comment_count": 1,
+   "child_comment_count": 1,
+   "restacks": 1,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "3e199148-6482-40c6-9fcc-e5cfcfc83af7",
+     "name": "chatgpt",
+     "slug": "chatgpt"
+    },
+    {
+     "id": "509c1de2-fffb-42fe-9e49-112352b66bf9",
+     "name": "openai",
+     "slug": "openai"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!Ssfy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7cc1823-6550-460f-b0f6-1f9549ddfa0c_800x400.png"
+  },
+  {
+   "id": 170469644,
+   "slug": "gpt-5-key-characteristics-pricing",
+   "canonical_url": "https://simonw.substack.com/p/gpt-5-key-characteristics-pricing",
+   "title": "GPT-5: Key characteristics, pricing and model card",
+   "subtitle": "Plus OpenAI's open weight models and a bunch more stuff about ChatGPT",
+   "description": "Plus OpenAI's open weight models and a bunch more stuff about ChatGPT",
+   "post_date": "2025-08-08T18:03:25.868Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 9772,
+   "reaction_count": 39,
+   "comment_count": 6,
+   "child_comment_count": 6,
+   "restacks": 6,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "3e199148-6482-40c6-9fcc-e5cfcfc83af7",
+     "name": "chatgpt",
+     "slug": "chatgpt"
+    },
+    {
+     "id": "509c1de2-fffb-42fe-9e49-112352b66bf9",
+     "name": "openai",
+     "slug": "openai"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!0Q9l!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1418cff1-5f2d-4893-bd34-d941a38e91d7_800x600.png"
+  },
+  {
+   "id": 169892981,
+   "slug": "reverse-engineering-some-updates",
+   "canonical_url": "https://simonw.substack.com/p/reverse-engineering-some-updates",
+   "title": "Reverse engineering some updates to Claude",
+   "subtitle": "Plus Qwen 3 Coder Flash, Gemini Deep Think, kimi-k2-turbo-preview",
+   "description": "Plus Qwen 3 Coder Flash, Gemini Deep Think, kimi-k2-turbo-preview",
+   "post_date": "2025-08-01T23:40:36.459Z",
+   "type": "newsletter",
+   "audience": "everyone",
+   "wordcount": 4522,
+   "reaction_count": 32,
+   "comment_count": 1,
+   "child_comment_count": 1,
+   "restacks": 0,
+   "publishedBylines": [
+    {
+     "id": 5753967,
+     "name": "Simon Willison",
+     "handle": "simonw"
+    }
+   ],
+   "postTags": [
+    {
+     "id": "67d6d9d5-3432-42d6-ade1-4f4b9d0ecf7d",
+     "name": "claude",
+     "slug": "claude"
+    },
+    {
+     "id": "cc10eec8-990b-4d01-b09b-302bb2c7179b",
+     "name": "anthropic",
+     "slug": "anthropic"
+    },
+    {
+     "id": "dfea94b3-e6cd-4e1e-80dc-35376e255ff1",
+     "name": "qwen",
+     "slug": "qwen"
+    },
+    {
+     "id": "f0ef5ba5-0988-435a-90f3-fd4fcb44a888",
+     "name": "llms",
+     "slug": "llms"
+    },
+    {
+     "id": "f6aad1b5-876c-43d7-adba-62e6ee69a79e",
+     "name": "ai",
+     "slug": "ai"
+    }
+   ],
+   "section_name": null,
+   "podcast_duration": null,
+   "truncated_body_text": "In this newsletter:",
+   "publication_id": 1173386,
+   "cover_image": "https://substackcdn.com/image/fetch/$s_!xfuV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b399fdc-edc5-4850-be38-402ed812a1ce_1728x1117.jpeg"
+  }
+ ],
+ "nextCursor": "eyJwb3N0X2RhdGUiOiIyMDI1LTA4LTAxVDIzOjQwOjM2LjQ1OTYxNloifQ=="
+}
