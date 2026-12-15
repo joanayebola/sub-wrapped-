@@ -33,7 +33,7 @@ Generating a report fetches live data from Substack, so the machine needs outbou
 | `npm test` | Vitest: unit tests plus integration tests against an in-process Postgres (PGlite) |
 | `npm run test:e2e` | Playwright on a mobile and a desktop browser, against `npm start`. Tests tagged `@network` use a real publication; skip them with `--grep-invert @network` |
 | `npm run db:dev` | Local Postgres-compatible server (PGlite) in `.data/pglite` |
-| `npm run db:migrate` | Applies `supabase/migrations/*.sql` to `MIGRATION_DATABASE_URL` or `DATABASE_URL` |
+| `npm run db:migrate` | Applies `db/migrations/*.sql` to `MIGRATION_DATABASE_URL`, `DATABASE_URL_UNPOOLED` or `DATABASE_URL`, reading `.env.local` if none is set |
 | `npm run check` | Lint, typecheck and unit tests |
 
 ## Documentation
@@ -45,9 +45,9 @@ Generating a report fetches live data from Substack, so the machine needs outbou
 | [METRIC_DEFINITIONS.md](METRIC_DEFINITIONS.md) | Every statistic, how it is calculated, exact or estimated, and the personality rules |
 | [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) | Site and slide design rules, colours with contrast ratios, type, motion |
 | [SECURITY.md](SECURITY.md) | Outbound fetch protection, ownership, sharing, imports, retention |
-| [DEPLOYMENT.md](DEPLOYMENT.md) | Vercel and Supabase setup, environment variables, cron |
+| [DEPLOYMENT.md](DEPLOYMENT.md) | Vercel and Neon setup, environment variables, cron |
 | [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) | Phases, what is done and verified, what isn't |
 
 ## Stack
 
-Next.js 16 (App Router, Cache Components), TypeScript (strict), Tailwind CSS 4, Framer Motion, Recharts, Zod, Postgres (Supabase in production, PGlite locally) via postgres.js, `next/og` (Satori and Resvg) for image cards, PapaParse, Vitest and Playwright.
+Next.js 16 (App Router, Cache Components), TypeScript (strict), Tailwind CSS 4, Framer Motion, Recharts, Zod, Postgres (Neon in production, PGlite locally) via postgres.js, `next/og` (Satori and Resvg) for image cards, PapaParse, Vitest and Playwright.

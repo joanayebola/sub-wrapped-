@@ -29,7 +29,7 @@ src/
     design/                 Slide themes and contrast maths
     events/                 Privacy-conscious product events
     db/                     postgres.js client and all SQL (repo.ts)
-supabase/migrations/        Schema, RLS, Supabase grants
+db/migrations/              Schema, constraints, RLS
 scripts/                    Local PGlite server, migration runner
 ```
 
@@ -71,7 +71,7 @@ scripts/                    Local PGlite server, migration runner
 | Table | Purpose |
 | --- | --- |
 | `reporting_periods` | Period ids (`2026`, `2026-Q3`, `2026-07`) and bounds |
-| `owners` | Anonymous owners: SHA-256 of the cookie token. Optional `user_id` link to Supabase Auth |
+| `owners` | Anonymous owners: SHA-256 of the cookie token. `user_id` is reserved for optional accounts (not built) |
 | `publications`, `authors` | Public metadata, with `metadata_fetched_at` and `archive_fetched_at` for freshness |
 | `publication_posts`, `post_authors` | Post metadata only: title, subtitle, date, type, audience, word count, public counts, tags. No body text |
 | `generation_jobs` | Durable job state, lease, checkpoint, coverage |
@@ -83,7 +83,7 @@ scripts/                    Local PGlite server, migration runner
 | `product_events` | Funnel events with a fixed name list (CHECK constraint) |
 | `rate_limits` | Counters keyed by bucket and hashed IP |
 
-RLS is enabled on every table with no policies for `anon`, so the database is not reachable from the browser with Supabase's public key. The app connects server-side. A second migration grants signed-in Supabase users read access to their own reports, for an optional future account feature.
+Production runs on Neon Postgres; development and tests use PGlite, a Postgres build that runs in-process. RLS is enabled on every table with no policies, so only the owner role the app connects as can reach the data. The app connects server-side only.
 
 ## Routes
 

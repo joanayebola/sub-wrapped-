@@ -42,7 +42,7 @@ export default function PrivacyPage() {
       </ul>
 
       <h2>Who we share with</h2>
-      <p>No one, except the infrastructure that runs the site: hosting (Vercel) and the database (Supabase). We don&apos;t sell data or use advertising trackers.</p>
+      <p>No one, except the infrastructure that runs the site: hosting (Vercel) and the database (Neon). We don&apos;t sell data or use advertising trackers.</p>
 
       <h2>Not Substack</h2>
       <p>Subwrapped is independent and not affiliated with Substack. Substack&apos;s own privacy policy covers your use of Substack.</p>

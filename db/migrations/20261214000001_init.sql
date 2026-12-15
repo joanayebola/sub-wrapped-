@@ -1,9 +1,7 @@
 -- Subwrapped initial schema.
 -- All application access goes through the server using the database owner
--- role. Row-level security is enabled on every table with no policies for the
--- `anon` and `authenticated` roles, so Supabase's public REST/GraphQL APIs
--- expose nothing. Owner-scoped policies for signed-in users live in the
--- following migration.
+-- role. Row-level security is enabled on every table with no policies, so any
+-- other role (for example one used by a hosted data API) can read nothing.
 
 create table if not exists reporting_periods (
   id text primary key check (id ~ '^\d{4}(-Q[1-4]|-(0[1-9]|1[0-2]))?$'),
@@ -19,7 +17,7 @@ create table if not exists owners (
   id uuid primary key default gen_random_uuid(),
   -- SHA-256 of the random owner token held in an httpOnly cookie. The token itself is never stored.
   key_hash text not null unique check (length(key_hash) = 64),
-  -- Optional link to a Supabase Auth user (see the auth policies migration).
+  -- Reserved for optional sign-in accounts (not built yet).
   user_id uuid,
   created_at timestamptz not null default now(),
   last_seen_at timestamptz not null default now()

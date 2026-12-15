@@ -1,22 +1,38 @@
 # Deployment
 
-Subwrapped is built for Vercel with a Supabase Postgres database. It runs on any Node 22 host with any Postgres 15+, as long as something calls the cron route every minute.
+Subwrapped is built for Vercel with a Neon Postgres database. It runs on any Node 22 host with any Postgres 15+, as long as something calls the cron route every minute.
 
-## 1. Database (Supabase)
+## 1. Database (Neon)
 
-1. Create a new Supabase project for Subwrapped. Don't share a project with another product: migrations revoke `anon` access to every table in `public`.
-2. Note two connection strings from **Connect**:
-   - **Transaction pooler**, port 6543, for `DATABASE_URL`. The app uses `prepare: false`, so it works with the pooler.
-   - **Direct connection**, port 5432, for migrations (`MIGRATION_DATABASE_URL`).
-3. Apply migrations from your machine:
+Either way below gives you two connection strings:
 
-   ```bash
-   MIGRATION_DATABASE_URL="postgres://…:5432/postgres" npm run db:migrate
-   ```
+- **Pooled** (the host contains `-pooler`), for the app: `DATABASE_URL`. The app uses `prepare: false`, so it works through Neon's PgBouncer pooler.
+- **Direct** (no `-pooler`), for migrations.
 
-   Migrations are idempotent and tracked in `schema_migrations`. Run the command again after every deploy that adds a file to `supabase/migrations/`.
+Neon's strings already include `sslmode=require&channel_binding=require`; keep them as they are.
 
-The app connects server-side only. It needs no Supabase anon or service key, and none should reach the browser. Supabase Auth is optional and not used yet. The second migration prepares `owners.user_id` for it.
+**Option A: through Vercel (simplest).** In the Vercel project, open **Storage**, add **Neon** from the Marketplace, and connect it to the project. Vercel then sets `DATABASE_URL` (pooled) and `DATABASE_URL_UNPOOLED` (direct) for you. `npm run db:migrate` uses `DATABASE_URL_UNPOOLED` automatically.
+
+**Option B: a Neon account of your own.**
+
+1. Create a project at neon.tech. Pick the AWS region nearest your Vercel functions (Vercel's default is `iad1`, Washington D.C., so choose US East).
+2. Under **Connect**, copy the connection string with **Connection pooling** on (for `DATABASE_URL`) and again with it off (for `MIGRATION_DATABASE_URL`).
+
+**Apply migrations** from your machine, once now and again after any deploy that adds a file to `db/migrations/`:
+
+```bash
+MIGRATION_DATABASE_URL="postgresql://…direct…/neondb?sslmode=require&channel_binding=require" npm run db:migrate
+```
+
+With Option A, pull the variables first with `vercel env pull .env.local`, then run `npm run db:migrate`.
+
+Migrations are idempotent and tracked in `schema_migrations`.
+
+**Notes**
+
+- The free plan suspends compute after 5 minutes idle. The first query after that waits about half a second while it wakes up; the app's 10 s connect timeout covers it.
+- Leave Neon's Data API and Neon Auth off. The app connects server-side as the owner role and needs neither. With row-level security on and no policies, other roles can't read anything anyway.
+- Preview deployments can use a Neon branch (a copy-on-write copy of the database), so testing never touches production data.
 
 ## 2. Vercel
 
@@ -25,8 +41,9 @@ The app connects server-side only. It needs no Supabase anon or service key, and
 
 | Variable | Required | Value |
 | --- | --- | --- |
-| `DATABASE_URL` | yes | Supabase transaction pooler URL |
-| `DATABASE_POOL_MAX` | no | Connections per instance, default 5. Keep it low with the pooler (2 to 5) |
+| `DATABASE_URL` | yes | Neon pooled connection string (set automatically by the Vercel integration) |
+| `DATABASE_URL_UNPOOLED` or `MIGRATION_DATABASE_URL` | for migrations | Neon direct connection string |
+| `DATABASE_POOL_MAX` | no | Connections per instance, default 5. Keep it low (2 to 5); Neon's pooler handles the rest |
 | `IP_HASH_SALT` | yes | 32+ random characters (`openssl rand -base64 32`) |
 | `CRON_SECRET` | yes | 32+ random characters. Vercel sends it to cron routes as a Bearer token |
 | `APP_URL` | recommended | Public origin, such as `https://subwrapped.example`. Falls back to `VERCEL_PROJECT_PRODUCTION_URL` |

@@ -16,7 +16,7 @@ Status is stated as built and tested, built but not separately tested, or not bu
 - **Configuration.** Next.js 16 app, strict TypeScript, Tailwind 4, Zod-validated environment.
 - **Outbound safety.** `safeFetch` blocks SSRF and DNS rebinding and enforces redirect, size, timeout and content-type limits (64 unit tests).
 - **Substack adapter.** Discovery from any address form, archive pagination with loop detection, and Zod parsing tolerant of unknown fields. Tested against recorded fixtures from real publications.
-- **Database.** Postgres schema with RLS on every table. Migrations run on Supabase and on plain Postgres or PGlite.
+- **Database.** Postgres schema with RLS on every table. Migrations run on any Postgres: Neon in production, PGlite locally and in tests.
 - **Durable jobs.** Lease, fencing, checkpoint, archive cache, backoff with a lease hold, partial completion, and cron resume (integration tests).
 
 ## Phase 3: statistics and story
@@ -69,7 +69,7 @@ Unknown publications and non-Substack sites return clear messages.
 ## Not built
 
 - **AI layer.** No model is called anywhere. The deterministic engine does everything the product shows, so nothing depends on AI. If one is added, it should only rephrase existing insights, take only public metrics (never subscriber data), and treat publication text as untrusted.
-- **Accounts.** Ownership is cookie-only. Clearing cookies loses access to reports (the FAQ says so). The schema has `owners.user_id` ready for Supabase Auth.
+- **Accounts.** Ownership is cookie-only. Clearing cookies loses access to reports (the FAQ says so). The schema has `owners.user_id` reserved for accounts.
 - **Views, open rate and revenue.** There is no verified public source or export format, so these are not calculated (see DATA_SOURCES.md).
 - **Content-Security-Policy.** Not configured yet; see SECURITY.md.
 
@@ -82,6 +82,6 @@ Unknown publications and non-Substack sites return clear messages.
 
 ## Next steps
 
-1. Add Supabase Auth sign-in, so reports survive cleared cookies and move across devices.
+1. Add optional sign-in (for example Neon Auth or email magic links), so reports survive cleared cookies and move across devices.
 2. Add a nonce-based Content-Security-Policy.
 3. Optionally, add the AI phrasing layer described above, behind a flag.

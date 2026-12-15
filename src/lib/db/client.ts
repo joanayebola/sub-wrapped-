@@ -8,7 +8,7 @@ const globalForDb = globalThis as unknown as { __subwrappedSql?: Sql };
 
 /**
  * One pooled client per server instance. `prepare: false` keeps it compatible
- * with Supabase's transaction-mode pooler (Supavisor, port 6543).
+ * with transaction-mode poolers such as Neon's pooled endpoint (PgBouncer).
  */
 export function db(): Sql {
   if (!globalForDb.__subwrappedSql) {

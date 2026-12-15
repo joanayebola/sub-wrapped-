@@ -7,7 +7,7 @@ import { z } from "zod";
  */
 const EnvSchema = z.object({
   NODE_ENV: z.enum(["development", "test", "production"]).default("development"),
-  /** Postgres connection string. Supabase: the pooler URL (transaction mode, port 6543). */
+  /** Postgres connection string. Neon: the pooled connection string (host contains -pooler). */
   DATABASE_URL: z.string().url().optional(),
   /** Public origin of the site, used in share links, cards and Open Graph tags. */
   APP_URL: z.string().url().default("http://localhost:3000"),

@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-export const MIGRATIONS_DIR = path.resolve(__dirname, "../../supabase/migrations");
+export const MIGRATIONS_DIR = path.resolve(__dirname, "../../db/migrations");
 
 export function listMigrations(): Array<{ name: string; sql: string }> {
   return fs

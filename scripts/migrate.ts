@@ -1,7 +1,8 @@
 /**
- * Applies supabase/migrations to the database in DATABASE_URL (any Postgres,
- * including Supabase). Idempotent: tracks applied files in schema_migrations.
- * Prefer the direct (non-pooled, port 5432) connection string for migrations.
+ * Applies db/migrations to any Postgres (Neon in production, PGlite locally).
+ * Idempotent: tracks applied files in schema_migrations. Uses the first of
+ * MIGRATION_DATABASE_URL, DATABASE_URL_UNPOOLED (set by Vercel's Neon
+ * integration) and DATABASE_URL. Prefer a direct (non-pooled) connection.
  */
 import { existsSync } from "node:fs";
 import postgres from "postgres";
@@ -9,10 +10,10 @@ import { applyMigrations } from "./lib/migrations";
 
 async function main() {
   // Local convenience: read .env.local when the variables aren't already set.
-  if (!process.env.MIGRATION_DATABASE_URL && !process.env.DATABASE_URL && existsSync(".env.local")) {
+  if (!process.env.MIGRATION_DATABASE_URL && !process.env.DATABASE_URL_UNPOOLED && !process.env.DATABASE_URL && existsSync(".env.local")) {
     process.loadEnvFile(".env.local");
   }
-  const url = process.env.MIGRATION_DATABASE_URL ?? process.env.DATABASE_URL;
+  const url = process.env.MIGRATION_DATABASE_URL ?? process.env.DATABASE_URL_UNPOOLED ?? process.env.DATABASE_URL;
   if (!url) {
     console.error("Set DATABASE_URL (or MIGRATION_DATABASE_URL) first.");
     process.exit(1);

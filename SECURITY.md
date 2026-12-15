@@ -74,9 +74,9 @@ Other abuse controls:
 
 ## Database
 
-- **RLS.** Row-level security is enabled on every table, with no policies for `anon`.
-- **Supabase grants.** On Supabase, the second migration revokes all `anon` privileges. Signed-in users can read only their own reports through an `owners.user_id` link; the optional account feature is not built yet.
-- **Server-only access.** The app connects server-side with the database URL. No Supabase key reaches the browser.
+- **Hosting.** Production uses Neon Postgres. Connections use TLS (`sslmode=require`, with channel binding in Neon's default connection string).
+- **RLS.** Row-level security is enabled on every table with no policies. Only the owner role the app connects as can read or write; any other role, such as one created for Neon's Data API if someone enables it, sees nothing.
+- **Server-only access.** The app connects server-side with the database URL. No database credential or API key reaches the browser. Keep the Data API off; the app doesn't use it.
 - **Validation.** All queries are parameterised (postgres.js tagged templates). `product_events.name` is limited by a CHECK constraint.
 
 ## Environment and errors
